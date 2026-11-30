@@ -21,7 +21,7 @@
 > Thank you for your patience :)
 
 ---
-** New Status Update **
+** New Status Update 11-30-2026**
 > ## ! Iam happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking .. 
 
 > You can download the first Beta that can work with you at this point 
