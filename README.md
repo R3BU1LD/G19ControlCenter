@@ -2,9 +2,9 @@
 
 ---
 
-> ## R3BU1LD is back with an new episode of how to save oure Logitech G19 Gaming keyboard
+> # R3BU1LD is back with an new episode of how to save oure Logitech G19 Gaming keyboard
 >
-> In this episode iam gonna do my best to make an application for everyone to use that have an G19 Keyboard and beeing to able to use it again before CORE ISOLATION started to break things
+> In this episode iam gonna do my best to make an application for everyone to use that have an G19 Keyboard and beeing able to use it again before CORE ISOLATION started to break things.
 >
 > Well i can asure you all that this it iam dissapointed and iam not going to trow an towel in to the ring for this . No i have waited long enough and its time . time to bring back that is ours to have
 >
@@ -16,7 +16,7 @@
 >
 ---
 
-> Preview Beta will come soon !
+> ### Preview Beta will come soon !
 
 Thank you for youre patience :)
 
