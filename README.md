@@ -25,7 +25,10 @@
 > ## ! Iam happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking .. 
 
 > You can download the first Beta that can work with you at this point 
-> Notice to all
+
+---
+
+> -- Notice to all
 > Keep in mind that this is an early stage Beta that has beeing worked on with allot of time and stress .
 > This program isnt perfect enough for me so iam going to build allot of modules that can work with the app.
 > For now you have an fully working application that can be used to use atleast 70% of the older functionality like color changing saving the colors behind M1 . M2 . M3 buttons you can see this in the live vieuw
