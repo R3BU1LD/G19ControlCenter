@@ -50,7 +50,7 @@
 
 A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS), built to bring the legendary **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
 
-> **Release Model:** Freeware binary releases (`Beta v1.0`) for daily use. Source code is currently kept private during active development.
+> **Release Model:** Freeware binary releases (`Beta v1.0`) for daily use.
 
 ---
 
