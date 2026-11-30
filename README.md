@@ -21,9 +21,9 @@
 > Thank you for your patience :)
 
 ---
-> ## Iam happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking .. 
+> ## ! Iam happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking .. 
 
-You can download the first Beta that can work with you at this point 
+> You can download the first Beta that can work with you at this point 
 > Notice to all
 > Keep in mind that this is an early stage Beta that has beeing worked on with allot of time and stress .
 > This program isnt perfect enough for me so iam going to build allot of modules that can work with the app.
