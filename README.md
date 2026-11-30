@@ -44,23 +44,7 @@
 
 A lightweight, modern open-source replacement for the legacy Logitech Gaming Software (LGS), built specifically to bring the legendary **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
 
-> **Status:** Active Development (Pre-Beta) — Core hardware communication, LCD rendering, RGB profiles, and Windows Startup are working!
-
----
-
-# ⌨️ Logitech G19 Control Center (Windows 10 / 11)
-
-A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS), designed to bring the **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
-
-> **Release Model:** Freeware binary releases for daily use. Source code is currently kept private during active development.
-
----
-
-# ⌨️ Logitech G19 Control Center (Windows 10 / 11)
-
-A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS), built to bring the legendary **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
-
-> **Release Model:** Freeware binary releases for daily use. Source code is currently kept private during active development.
+> **Status:** Active Development (Pre-Beta) — Core hardware communication, LCD rendering, RGB profiles, and Windows Startup are working Macros keys are working now . More to come!
 
 ---
 
