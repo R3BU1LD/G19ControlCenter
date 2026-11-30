@@ -28,15 +28,15 @@
 
 ---
 
-> -- Notice to all
-> -Keep in mind that this is an early stage Beta that has beeing worked on with allot of time and stress .
-> This program isnt perfect enough for me so iam going to build allot of modules that can work with the app.
-> - For now you have an fully working application that can be used to use atleast 70% of the older functionality like color changing saving the colors behind M1 . M2 . M3 buttons you can see this in the live vieuw
-> - I have added allot of colors for you to command basic colors and 3 sliders for more control over the colors ..
-> - I have tested this program non stop to be safe for anyone else to use .. Dont worry about crashes i have faced it for you ..
-> - Iam still working on the application to be more perfectionist on the UI making it better and bigger and full of goodies that can bring your G19 to an new fase of life ..
->
-> - Its safe now to say that Core Isolation wont affect this program in any way XD yes i have tested this extremely and you can keep that isolation in any way you like off on this program wont look at that as this program is > build on the latest .NET 11.0 Framework.
+> ### 📢 Notice to All
+> * Please keep in mind that this is an early-stage **Beta** that was built with a lot of time, passion, and late-night stress!
+> * It isn't perfect enough for me just yet, so I'm going to build many more modules to expand what the app can do.
+> * For now, you have a fully working application that already restores at least **70% of the classic functionality**—such as changing RGB colors, saving your custom colors under the **M1, M2, and M3** buttons, and seeing everything update in the live view.
+> * I've added a wide selection of one-click color presets along with **3 RGB sliders** for full control over your backlight.
+> * I have tested this program non-stop to make sure it is safe and reliable for everyone to use. **Don't worry about crashes—I already faced them all for you!**
+> * I am still perfecting the UI to make it bigger, better, and packed with goodies to give your G19 a whole new lease on life.
+> * **Windows Core Isolation (Memory Integrity) Safe:** It is safe to say that Core Isolation won't affect this program in any way! Yes, I tested this thoroughly—you can leave Core Isolation **ON or OFF** however you like, as this application is built cleanly on the latest **.NET 11.0 Framework**.
+
 ---
 
 ---
