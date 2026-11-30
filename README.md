@@ -18,10 +18,10 @@
 
 > ### Preview Beta will come soon !
 
-Thank you for your patience :)
+> Thank you for your patience :)
 
 ---
-Iam happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking .. 
+> ## Iam happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking .. 
 
 You can download the first Beta that can work with you at this point 
 > Notice to all
