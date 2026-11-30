@@ -73,9 +73,9 @@ namespace G19ControlCenter
             if (sender is Button btn && btn.Tag is string rgbStr)
             {
                 var parts = rgbStr.Split(',');
-                SliderR.Value = byte.Parse(parts[1]);
-                SliderG.Value = byte.Parse(parts[2]);
-                SliderB.Value = byte.Parse(parts[3]);
+                SliderR.Value = byte.Parse(parts[0]);
+                SliderG.Value = byte.Parse(parts[1]);
+                SliderB.Value = byte.Parse(parts[2]);
             }
         }
 
