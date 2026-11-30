@@ -29,14 +29,14 @@
 ---
 
 > -- Notice to all
-> Keep in mind that this is an early stage Beta that has beeing worked on with allot of time and stress .
+> -Keep in mind that this is an early stage Beta that has beeing worked on with allot of time and stress .
 > This program isnt perfect enough for me so iam going to build allot of modules that can work with the app.
-> For now you have an fully working application that can be used to use atleast 70% of the older functionality like color changing saving the colors behind M1 . M2 . M3 buttons you can see this in the live vieuw
-> I have added allot of colors for you to command basic colors and 3 sliders for more control over the colors ..
-> I have tested this program non stop to be safe for anyone else to use .. Dont worry about crashes i have faced it for you ..
-> Iam still working on the application to be more perfectionist on the UI making it better and bigger and full of goodies that can bring your G19 to an new fase of life ..
+> - For now you have an fully working application that can be used to use atleast 70% of the older functionality like color changing saving the colors behind M1 . M2 . M3 buttons you can see this in the live vieuw
+> - I have added allot of colors for you to command basic colors and 3 sliders for more control over the colors ..
+> - I have tested this program non stop to be safe for anyone else to use .. Dont worry about crashes i have faced it for you ..
+> - Iam still working on the application to be more perfectionist on the UI making it better and bigger and full of goodies that can bring your G19 to an new fase of life ..
 >
-> Its safe now to say that Core Isolation wont affect this program in any way XD yes i have tested this extremely and you can keep that isolation in any way you like off on this program wont look at that as this program is > build on the latest .NET 11.0 Framework.
+> - Its safe now to say that Core Isolation wont affect this program in any way XD yes i have tested this extremely and you can keep that isolation in any way you like off on this program wont look at that as this program is > build on the latest .NET 11.0 Framework.
 ---
 
 ---
