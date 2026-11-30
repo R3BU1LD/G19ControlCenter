@@ -42,8 +42,6 @@
 ---
 # ⌨️ Logitech G19 Control Center (.NET 11) — Work in Progress
 
-A lightweight, modern open-source replacement for the legacy Logitech Gaming Software (LGS), built specifically to bring the legendary **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
-
 > **Status:** Active Development (Pre-Beta) — Core hardware communication, LCD rendering, RGB profiles, and Windows Startup are working Macros keys are working now . More to come!
 
 ---
