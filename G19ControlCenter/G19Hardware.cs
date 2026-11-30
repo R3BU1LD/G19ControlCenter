@@ -1,5 +1,4 @@
 ﻿using LibUsbDotNet;
-using LibUsbDotNet.LibUsb;
 using LibUsbDotNet.Main;
 using Microsoft.Win32.SafeHandles;
 using System;
@@ -11,14 +10,12 @@ namespace G19ControlCenter
 {
     public class G19Hardware : IDisposable
     {
-        // USB ID's van de Logitech G19
         private const int VendorId = 0x046D;
         private const int LcdProductId = 0xC229;
 
         private UsbDevice? _lcdDevice;
         private UsbEndpointWriter? _lcdWriter;
 
-        // De exacte 512-byte header die het G19 LCD-scherm verwacht
         private static readonly byte[] LcdHeader = new byte[512]
         {
             0x10, 0x0F, 0x00, 0x58, 0x02, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x3F, 0x01, 0xEF, 0x00, 0x0F,
@@ -60,6 +57,18 @@ namespace G19ControlCenter
         // ==========================================
         public bool ConnectLcd()
         {
+            _lcdWriter?.Dispose();
+            if (_lcdDevice != null)
+            {
+                if (_lcdDevice.IsOpen)
+                {
+                    if (_lcdDevice is IUsbDevice wholeUsb)
+                        wholeUsb.ReleaseInterface(0);
+                    _lcdDevice.Close();
+                }
+                _lcdDevice = null;
+            }
+
             var finder = new UsbDeviceFinder(VendorId, LcdProductId);
             _lcdDevice = UsbDevice.OpenUsbDevice(finder);
 
@@ -79,7 +88,6 @@ namespace G19ControlCenter
         {
             if (_lcdWriter == null) return;
 
-            // Zorg dat het plaatje altijd exact 320x240 is
             using Bitmap resized = image.Width == 320 && image.Height == 240
                 ? new Bitmap(image)
                 : new Bitmap(image, new Size(320, 240));
@@ -90,7 +98,6 @@ namespace G19ControlCenter
 
         private static byte[] ConvertToG19Format(Bitmap bmp)
         {
-            // 512 bytes header + (320 * 240 * 2 bytes per pixel) = 154.112 bytes
             byte[] data = new byte[512 + (320 * 240 * 2)];
             Buffer.BlockCopy(LcdHeader, 0, data, 0, 512);
 
@@ -102,7 +109,6 @@ namespace G19ControlCenter
                 Marshal.Copy(bmpData.Scan0, rgbValues, 0, rgbValues.Length);
 
                 int destIndex = 512;
-                // De G19 verwacht pixels kolom-voor-kolom (X van 0..319, Y van 0..239)
                 for (int x = 0; x < 320; x++)
                 {
                     for (int y = 0; y < 240; y++)
@@ -112,7 +118,6 @@ namespace G19ControlCenter
                         byte g = rgbValues[srcIndex + 1];
                         byte r = rgbValues[srcIndex + 2];
 
-                        // Omzetten naar 16-bit RGB565 (Little Endian)
                         ushort rgb565 = (ushort)(((r & 0xF8) << 8) | ((g & 0xFC) << 3) | (b >> 3));
                         data[destIndex++] = (byte)(rgb565 & 0xFF);
                         data[destIndex++] = (byte)((rgb565 >> 8) & 0xFF);
@@ -128,15 +133,43 @@ namespace G19ControlCenter
         }
 
         // ==========================================
-        // 2. RGB VERLICHTING FUNCTIES
+        // 2. RGB VERLICHTING & M-LED FUNCTIES
         // ==========================================
         public static bool SetBacklightColor(Color color) => SetBacklightColor(color.R, color.G, color.B);
 
         public static bool SetBacklightColor(byte red, byte green, byte blue)
         {
+            return SendG19FeatureReport(new byte[] { 0x07, red, green, blue });
+        }
+
+        public bool SetMKeyLeds(bool m1, bool m2, bool m3, bool mr)
+        {
+            byte ledMask = 0;
+            if (m1) ledMask |= 0x80; // M1
+            if (m2) ledMask |= 0x40; // M2
+            if (m3) ledMask |= 0x20; // M3
+            if (mr) ledMask |= 0x10; // MR
+
+            byte[] payload = new byte[] { 0x05, ledMask };
+
+            bool okUsb = false;
+            if (_lcdDevice != null)
+            {
+                var setupFeature = new UsbSetupPacket(0x21, 0x09, 0x0305, 1, 2);
+                okUsb = _lcdDevice.ControlTransfer(ref setupFeature, payload, 2, out _);
+            }
+
+            bool okHid = SendG19FeatureReport(payload);
+            return okUsb || okHid;
+        }
+
+        private static bool SendG19FeatureReport(byte[] report)
+        {
             HidD_GetHidGuid(out Guid hidGuid);
             IntPtr deviceInfoSet = SetupDiGetClassDevs(ref hidGuid, IntPtr.Zero, IntPtr.Zero, 0x02 | 0x10);
             if (deviceInfoSet == IntPtr.Zero) return false;
+
+            bool anySuccess = false;
 
             try
             {
@@ -157,13 +190,13 @@ namespace G19ControlCenter
                             if (path != null && path.Contains("vid_046d", StringComparison.OrdinalIgnoreCase) &&
                                (path.Contains("pid_c228", StringComparison.OrdinalIgnoreCase) || path.Contains("pid_c229", StringComparison.OrdinalIgnoreCase)))
                             {
-                                using SafeFileHandle handle = CreateFile(path, 0xC0000000, 0x03, IntPtr.Zero, 3, 0, IntPtr.Zero);
+                                using SafeFileHandle handle = CreateFile(path, 0, 0x03, IntPtr.Zero, 3, 0, IntPtr.Zero);
                                 if (!handle.IsInvalid)
                                 {
-                                    byte[] report = [0x07, red, green, blue];
                                     if (HidD_SetFeature(handle, report, report.Length))
-                                        return true;
-                                }
+                                        anySuccess = true;
+                                    
+}
                             }
                         }
                     }
@@ -177,10 +210,8 @@ namespace G19ControlCenter
             {
                 SetupDiDestroyDeviceInfoList(deviceInfoSet);
             }
-
-            return false;
+            return anySuccess;
         }
-
         public void Dispose()
         {
             _lcdWriter?.Dispose();
@@ -195,9 +226,7 @@ namespace G19ControlCenter
             }
             UsbDevice.Exit();
         }
-
         #region Windows HID P/Invoke
-       
         [DllImport("hid.dll", SetLastError = true)]
         private static extern void HidD_GetHidGuid(out Guid hidGuid);
         [DllImport("hid.dll", SetLastError = true)]

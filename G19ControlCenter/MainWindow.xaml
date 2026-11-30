@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:G19ControlCenter"
         mc:Ignorable="d"
         Title="Logitech G19 Control Center (.NET 11)" Height="540" Width="820"
-        Background="#1E1E24" Foreground="White" WindowStartupLocation="CenterScreen">
+        Background="#FF071A1B" Foreground="White" WindowStartupLocation="CenterScreen">
     <Grid Margin="20">
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="360"/>
@@ -15,32 +15,69 @@
 
         <!-- LINKERKOLOM: LCD PREVIEW & STATUS -->
         <StackPanel Grid.Column="0" Margin="0,0,20,0">
-            <TextBlock Text="G19 LCD Scherm (320x240)" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+            <TextBlock Text="G19 LCD Scherm (320x240)" FontSize="16" FontWeight="Bold" Margin="0,0,0,10">
+                <TextBlock.Effect>
+                    <DropShadowEffect/>
+                </TextBlock.Effect>
+                <TextBlock.Foreground>
+                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                        <GradientStop Color="#FFF10505"/>
+                        <GradientStop Color="White" Offset="1"/>
+                    </LinearGradientBrush>
+                </TextBlock.Foreground>
+            </TextBlock>
 
             <Border BorderBrush="#3E3E4A" BorderThickness="2" CornerRadius="6" Padding="4" Background="Black" HorizontalAlignment="Left">
+                <Border.Effect>
+                    <DropShadowEffect Color="#FF01F1EC" Direction="0" ShadowDepth="0" BlurRadius="25"/>
+                </Border.Effect>
                 <Image x:Name="LcdPreviewImage" Width="320" Height="240" Stretch="Fill"/>
             </Border>
 
             <TextBlock x:Name="LcdStatusText" Text="LCD Status: Verbinding zoeken..." Foreground="#A0A0B0" Margin="0,10,0,15"/>
 
-            <Button x:Name="BtnReconnectLcd" Content="LCD Opnieuw Verbinden" Height="34" Background="#2D2D3A" Foreground="White" BorderBrush="#4E4E60" Click="BtnReconnectLcd_Click"/>
+            <Button x:Name="BtnReconnectLcd" Content="LCD Opnieuw Verbinden" Height="34" BorderBrush="#4E4E60" Click="BtnReconnectLcd_Click" Background="{x:Null}">
+                <Button.Effect>
+                    <DropShadowEffect Color="#FF01F1EC" Direction="0" ShadowDepth="0" BlurRadius="25"/>
+                </Button.Effect>
+                <Button.Foreground>
+                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                        <GradientStop Color="#FFED3535"/>
+                        <GradientStop Color="White" Offset="1"/>
+                    </LinearGradientBrush>
+                </Button.Foreground>
+            </Button>
         </StackPanel>
 
         <!-- RECHTERKOLOM: RGB VERLICHTING & G-TOETSEN -->
         <StackPanel Grid.Column="1">
             <TextBlock Text="RGB Toetsverlichting" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
 
-            <!-- Snelkeuze kleurknoppen -->
-            <WrapPanel Margin="0,0,0,15">
-                <Button Content="Rood" Width="65" Height="30" Margin="0,0,8,0" Background="#D32F2F" Foreground="White" Click="PresetColor_Click" Tag="255,0,0"/>
-                <Button Content="Groen" Width="65" Height="30" Margin="0,0,8,0" Background="#388E3C" Foreground="White" Click="PresetColor_Click" Tag="0,255,0"/>
-                <Button Content="Blauw" Width="65" Height="30" Margin="0,0,8,0" Background="#1976D2" Foreground="White" Click="PresetColor_Click" Tag="0,120,255"/>
-                <Button Content="Paars" Width="65" Height="30" Margin="0,0,8,0" Background="#7B1FA2" Foreground="White" Click="PresetColor_Click" Tag="180,0,255"/>
-                <Button Content="Wit" Width="65" Height="30" Background="#E0E0E0" Foreground="Black" Click="PresetColor_Click" Tag="255,255,255"/>
-            </WrapPanel>
+            <!-- Snelkeuze kleurknoppen (16 kleuren in 2 rijen, allemaal gekoppeld aan PresetColor_Click) -->
+            <UniformGrid Columns="8" Margin="0,0,0,15">
+                <!-- Rij 1: Basiskleuren & warme tinten -->
+                <Button Content="Rood" Height="28" Margin="0,0,4,4" Background="#D32F2F" Foreground="White" Click="PresetColor_Click" Tag="255,0,0" ToolTip="Rood (255, 0, 0)"/>
+                <Button Content="Oranje" Height="28" Margin="0,0,4,4" Background="#F57C00" Foreground="White" Click="PresetColor_Click" Tag="255,80,0" ToolTip="Oranje (255, 80, 0)"/>
+                <Button Content="Goud" Height="28" Margin="0,0,4,4" Background="#FFA000" Foreground="Black" Click="PresetColor_Click" Tag="255,150,0" ToolTip="Goud (255, 150, 0)"/>
+                <Button Content="Geel" Height="28" Margin="0,0,4,4" Background="#FBC02D" Foreground="Black" Click="PresetColor_Click" Tag="255,230,0" ToolTip="Geel (255, 230, 0)"/>
+                <Button Content="Lime" Height="28" Margin="0,0,4,4" Background="#7CB342" Foreground="Black" Click="PresetColor_Click" Tag="120,255,0" ToolTip="Lime (120, 255, 0)"/>
+                <Button Content="Groen" Height="28" Margin="0,0,4,4" Background="#388E3C" Foreground="White" Click="PresetColor_Click" Tag="0,255,0" ToolTip="Groen (0, 255, 0)"/>
+                <Button Content="Mint" Height="28" Margin="0,0,4,4" Background="#00BFA5" Foreground="Black" Click="PresetColor_Click" Tag="0,255,140" ToolTip="Mint (0, 255, 140)"/>
+                <Button Content="Cyaan" Height="28" Margin="0,0,0,4" Background="#00ACC1" Foreground="Black" Click="PresetColor_Click" Tag="0,255,255" ToolTip="Cyaan (0, 255, 255)"/>
 
-            <!-- RGB Sliders -->
-            <Grid Margin="0,0,0,20">
+                <!-- Rij 2: Koele tinten, paars, roze & wit -->
+                <Button Content="Lichtblauw" Height="28" Margin="0,0,4,0" FontSize="10" Background="#039BE5" Foreground="White" Click="PresetColor_Click" Tag="0,170,255" ToolTip="Lichtblauw (0, 170, 255)"/>
+                <Button Content="Blauw" Height="28" Margin="0,0,4,0" Background="#1976D2" Foreground="White" Click="PresetColor_Click" Tag="0,120,255" ToolTip="Blauw (0, 120, 255)"/>
+                <Button Content="Diepblauw" Height="28" Margin="0,0,4,0" FontSize="10" Background="#283593" Foreground="White" Click="PresetColor_Click" Tag="0,20,255" ToolTip="Diepblauw (0, 20, 255)"/>
+                <Button Content="Indigo" Height="28" Margin="0,0,4,0" Background="#5E35B1" Foreground="White" Click="PresetColor_Click" Tag="90,0,255" ToolTip="Indigo (90, 0, 255)"/>
+                <Button Content="Paars" Height="28" Margin="0,0,4,0" Background="#7B1FA2" Foreground="White" Click="PresetColor_Click" Tag="180,0,255" ToolTip="Paars (180, 0, 255)"/>
+                <Button Content="Magenta" Height="28" Margin="0,0,4,0" FontSize="11" Background="#C2185B" Foreground="White" Click="PresetColor_Click" Tag="255,0,180" ToolTip="Magenta (255, 0, 180)"/>
+                <Button Content="Roze" Height="28" Margin="0,0,4,0" Background="#EC407A" Foreground="White" Click="PresetColor_Click" Tag="255,40,120" ToolTip="Roze (255, 40, 120)"/>
+                <Button Content="Wit" Height="28" Margin="0,0,0,0" Background="#E0E0E0" Foreground="Black" Click="PresetColor_Click" Tag="255,255,255" ToolTip="Wit (255, 255, 255)"/>
+            </UniformGrid>
+
+            <!-- RGB Sliders (ongewijzigd) -->
+            <Grid Margin="0,0,0,15">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="60"/>
                     <ColumnDefinition Width="*"/>
@@ -53,23 +90,80 @@
                 </Grid.RowDefinitions>
 
                 <TextBlock Grid.Row="0" Grid.Column="0" Text="Rood:" VerticalAlignment="Center"/>
-                <Slider x:Name="SliderR" Grid.Row="0" Grid.Column="1" Minimum="0" Maximum="255" Value="0" VerticalAlignment="Center" ValueChanged="RgbSlider_ValueChanged"/>
+                <Slider x:Name="SliderR" Grid.Row="0" Grid.Column="1" Minimum="0" Maximum="255" Value="0" VerticalAlignment="Center" ValueChanged="RgbSlider_ValueChanged">
+                    <Slider.Effect>
+                        <DropShadowEffect Color="#FF10C0C5" Direction="0" ShadowDepth="0" BlurRadius="15"/>
+                    </Slider.Effect>
+                </Slider>
                 <TextBlock Grid.Row="0" Grid.Column="2" Text="{Binding ElementName=SliderR, Path=Value, StringFormat={}{0:0}}" HorizontalAlignment="Right" VerticalAlignment="Center"/>
 
                 <TextBlock Grid.Row="1" Grid.Column="0" Text="Groen:" VerticalAlignment="Center"/>
-                <Slider x:Name="SliderG" Grid.Row="1" Grid.Column="1" Minimum="0" Maximum="255" Value="150" VerticalAlignment="Center" ValueChanged="RgbSlider_ValueChanged"/>
+                <Slider x:Name="SliderG" Grid.Row="1" Grid.Column="1" Minimum="0" Maximum="255" Value="150" VerticalAlignment="Center" ValueChanged="RgbSlider_ValueChanged">
+                    <Slider.Effect>
+                        <DropShadowEffect Color="#FF10C0C5" Direction="0" ShadowDepth="0" BlurRadius="15"/>
+                    </Slider.Effect>
+                </Slider>
                 <TextBlock Grid.Row="1" Grid.Column="2" Text="{Binding ElementName=SliderG, Path=Value, StringFormat={}{0:0}}" HorizontalAlignment="Right" VerticalAlignment="Center"/>
 
                 <TextBlock Grid.Row="2" Grid.Column="0" Text="Blauw:" VerticalAlignment="Center"/>
-                <Slider x:Name="SliderB" Grid.Row="2" Grid.Column="1" Minimum="0" Maximum="255" Value="255" VerticalAlignment="Center" ValueChanged="RgbSlider_ValueChanged"/>
+                <Slider x:Name="SliderB" Grid.Row="2" Grid.Column="1" Minimum="0" Maximum="255" Value="255" VerticalAlignment="Center" ValueChanged="RgbSlider_ValueChanged">
+                    <Slider.Effect>
+                        <DropShadowEffect Color="#FF10C0C5" Direction="0" ShadowDepth="0" BlurRadius="15"/>
+                    </Slider.Effect>
+                </Slider>
                 <TextBlock Grid.Row="2" Grid.Column="2" Text="{Binding ElementName=SliderB, Path=Value, StringFormat={}{0:0}}" HorizontalAlignment="Right" VerticalAlignment="Center"/>
             </Grid>
 
+            <!-- M1 / M2 / M3 MACRO PROFIELEN -->
+            <TextBlock Text="Macro Profielen (M1 / M2 / M3)" FontSize="14" FontWeight="Bold" Margin="0,0,0,8" Foreground="White"/>
+            <UniformGrid Columns="3" Margin="0,0,0,12">
+                <Border x:Name="BorderM1" CornerRadius="6" BorderThickness="2" BorderBrush="#FF9800" Background="#162229" Margin="0,0,6,0">
+                    <Button x:Name="BtnM1" Height="42" Background="Transparent" BorderThickness="0" Foreground="White" Click="MProfileBlock_Click" Tag="1">
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                            <Ellipse x:Name="LedDotM1" Width="10" Height="10" Fill="#FF9800" Margin="0,0,8,0"/>
+                            <StackPanel>
+                                <TextBlock Text="M1" FontWeight="Bold" FontSize="13"/>
+                                <TextBlock Text="Macro 1" FontSize="10" Foreground="#90A4AE"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Button>
+                </Border>
+
+                <Border x:Name="BorderM2" CornerRadius="6" BorderThickness="2" BorderBrush="#2E3B43" Background="#162229" Margin="3,0,3,0">
+                    <Button x:Name="BtnM2" Height="42" Background="Transparent" BorderThickness="0" Foreground="White" Click="MProfileBlock_Click" Tag="2">
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                            <Ellipse x:Name="LedDotM2" Width="10" Height="10" Fill="#37474F" Margin="0,0,8,0"/>
+                            <StackPanel>
+                                <TextBlock Text="M2" FontWeight="Bold" FontSize="13"/>
+                                <TextBlock Text="Macro 2" FontSize="10" Foreground="#90A4AE"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Button>
+                </Border>
+
+                <Border x:Name="BorderM3" CornerRadius="6" BorderThickness="2" BorderBrush="#2E3B43" Background="#162229" Margin="6,0,0,0">
+                    <Button x:Name="BtnM3" Height="42" Background="Transparent" BorderThickness="0" Foreground="White" Click="MProfileBlock_Click" Tag="3">
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                            <Ellipse x:Name="LedDotM3" Width="10" Height="10" Fill="#37474F" Margin="0,0,8,0"/>
+                            <StackPanel>
+                                <TextBlock Text="M3" FontWeight="Bold" FontSize="13"/>
+                                <TextBlock Text="Macro 3" FontSize="10" Foreground="#90A4AE"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Button>
+                </Border>
+            </UniformGrid>
+
             <!-- G-Toetsen & Macro Log -->
-            <TextBlock Text="G-Toetsen &amp; Macro Activiteit" FontSize="16" FontWeight="Bold" Margin="0,10,0,10"/>
-            <Border Background="#141418" BorderBrush="#3E3E4A" BorderThickness="1" CornerRadius="6" Padding="10" Height="185">
+            <TextBlock Text="G-Toetsen &amp; Macro Activiteit" FontSize="16" FontWeight="Bold" Margin="0,4,0,8"/>
+            <Border Background="#141418" BorderBrush="#3E3E4A" BorderThickness="1" CornerRadius="6" Padding="10" Height="150">
+                <Border.Effect>
+                    <DropShadowEffect Color="#FF01F1EC" Direction="0" ShadowDepth="0" BlurRadius="25"/>
+                </Border.Effect>
                 <ListBox x:Name="MacroLogList" Background="Transparent" Foreground="#00E676" BorderThickness="0" FontFamily="Consolas"/>
             </Border>
+            <Button x:Name="BtnSaveLog" Content="Log Opslaan (.txt)" Height="32" Margin="0,10,0,0"
+                    Background="#2D2D3A" Foreground="White" BorderBrush="#4E4E60" Click="BtnSaveLog_Click"/>
         </StackPanel>
     </Grid>
 </Window>
