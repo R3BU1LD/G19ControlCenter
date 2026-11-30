@@ -1,0 +1,49 @@
+﻿<Window x:Class="G19ControlCenter.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:G19ControlCenter"
+        mc:Ignorable="d"
+        Title="Settings - Logitech G19 Control Center" Height="360" Width="460"
+        Background="#FF071A1B" Foreground="White"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="⚙ Instellingen" FontSize="18" FontWeight="Bold" Foreground="#00E5FF" Margin="0,0,0,15"/>
+
+        <Border Grid.Row="1" Background="#141418" BorderBrush="#3E3E4A" BorderThickness="1" CornerRadius="6" Padding="16">
+            <StackPanel>
+                <TextBlock Text="Windows Opstartgedrag" FontSize="14" FontWeight="Bold" Foreground="White" Margin="0,0,0,10"/>
+
+                <CheckBox x:Name="ChkStartWithWindows"
+                          Content="Start with Windows (automatisch opstarten)"
+                          Foreground="White" FontSize="13" Margin="0,0,0,10"
+                          Checked="ChkStartWithWindows_Changed"
+                          Unchecked="ChkStartWithWindows_Changed"/>
+
+                <CheckBox x:Name="ChkStartMinimized"
+                          Content="Direct minimaliseren naar systeemvak bij Windows-opstart"
+                          Foreground="#B0BEC5" FontSize="12" Margin="20,0,0,15"
+                          Checked="ChkStartWithWindows_Changed"
+                          Unchecked="ChkStartWithWindows_Changed"/>
+
+                <Separator Background="#2E3B43" Margin="0,5,0,15"/>
+
+                <TextBlock Text="Configuratie &amp; Opslag" FontSize="14" FontWeight="Bold" Foreground="White" Margin="0,0,0,6"/>
+                <TextBlock x:Name="TxtConfigPath" Text="Kleurprofielen worden opgeslagen in g19_colors.json"
+                           FontSize="12" Foreground="#90A4AE" TextWrapping="Wrap"/>
+            </StackPanel>
+        </Border>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,15,0,0">
+            <Button Content="Sluiten" Width="95" Height="32" Background="#163A3D" Foreground="White"
+                    BorderBrush="#00E5FF" BorderThickness="1" Click="BtnClose_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

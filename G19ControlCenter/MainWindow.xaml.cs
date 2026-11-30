@@ -27,11 +27,11 @@ namespace G19ControlCenter
         // M1, M2, M3 kleurgeheugen ("Remember this color")
         private int _activeMProfile = 1;
         private bool _isRecordingColor = false;
-        private readonly byte[][] _mColors =
+        private readonly int[][] _mColors =
         {
-            new byte[] { 0, 150, 255 }, // M1 standaard: Blauw
-            new byte[] { 255, 50, 0 },  // M2 standaard: Oranje/Rood
-            new byte[] { 0, 255, 100 }  // M3 standaard: Groen
+            new int[] { 0, 150, 255 }, // M1 standaard: Blauw
+            new int[] { 255, 50, 0 },  // M2 standaard: Oranje/Rood
+            new int[] { 0, 255, 100 }  // M3 standaard: Groen
         };
         private readonly string _colorFilePath = Path.Combine(AppContext.BaseDirectory, "g19_colors.json");
 
@@ -136,6 +136,28 @@ namespace G19ControlCenter
             Close();
         }
 
+        private void BtnOpenSettings_Click(object sender, RoutedEventArgs e)
+        {
+            var settingsWin = new SettingsWindow
+            {
+                Owner = this
+            };
+            settingsWin.StatusLogged += msg => LogMacro(msg);
+            settingsWin.ShowDialog();
+        }
+
+        private void BtnMinimizeToTray_Click(object sender, RoutedEventArgs e)
+        {
+            Hide();
+            _trayIcon?.ShowBalloonTip(2000, "Logitech G19", "Draait op de achtergrond in het systeemvak.", WinForms.ToolTipIcon.Info);
+        }
+
+        private void BtnExitApp_Click(object sender, RoutedEventArgs e)
+        {
+            ExitApplication();
+        }
+
+
         protected override void OnClosing(CancelEventArgs e)
         {
             if (!_isExiting)
@@ -184,7 +206,19 @@ namespace G19ControlCenter
         private void RgbSlider_ValueChanged(object sender, RoutedPropertyChangedEventArgs<double> e)
         {
             if (!_isInitialized) return;
-            G19Hardware.SetBacklightColor((byte)SliderR.Value, (byte)SliderG.Value, (byte)SliderB.Value);
+
+            int r = (int)SliderR.Value;
+            int g = (int)SliderG.Value;
+            int b = (int)SliderB.Value;
+
+            G19Hardware.SetBacklightColor((byte)r, (byte)g, (byte)b);
+
+            // Sla direct op in het huidige M-profiel
+            int[] currentProfileColor = _mColors.ElementAt(_activeMProfile - 1);
+            currentProfileColor.SetValue(r, 0);
+            currentProfileColor.SetValue(g, 1);
+            currentProfileColor.SetValue(b, 2);
+            SaveColors();
         }
 
         private void PresetColor_Click(object sender, RoutedEventArgs e)
@@ -212,6 +246,12 @@ namespace G19ControlCenter
             _isInitialized = true;
 
             G19Hardware.SetBacklightColor(r, g, b);
+
+            int[] currentProfileColor = _mColors.ElementAt(_activeMProfile - 1);
+            currentProfileColor.SetValue((int)r, 0);
+            currentProfileColor.SetValue((int)g, 1);
+            currentProfileColor.SetValue((int)b, 2);
+            SaveColors();
         }
 
         private void MProfileBlock_Click(object sender, RoutedEventArgs e)
@@ -243,7 +283,8 @@ namespace G19ControlCenter
         {
             if (_isRecordingColor)
             {
-                _mColors[profile - 1] = new byte[] { (byte)SliderR.Value, (byte)SliderG.Value, (byte)SliderB.Value };
+                _mColors[profile - 1] = new int[] { (int)SliderR.Value, (int)SliderG.Value, (int)SliderB.Value };
+
                 _isRecordingColor = false;
                 SaveColors();
                 LogMacro($"Kleur ({SliderR.Value:0}, {SliderG.Value:0}, {SliderB.Value:0}) opgeslagen op M{profile}!");
@@ -255,10 +296,25 @@ namespace G19ControlCenter
         private void ActivateMProfile(int profile)
         {
             _activeMProfile = profile;
-            byte[] rgb = _mColors.ElementAt(profile - 1);
-            SetPresetRgb(rgb.ElementAt(0), rgb.ElementAt(1), rgb.ElementAt(2));
+            int[] rgb = _mColors.ElementAt(profile - 1);
+
+            byte r = (byte)rgb.ElementAt(0);
+            byte g = (byte)rgb.ElementAt(1);
+            byte b = (byte)rgb.ElementAt(2);
+
+            // Zet de sliders zonder dat RgbSlider_ValueChanged meteen weer overschrijft
+            _isInitialized = false;
+            SliderR.Value = r;
+            SliderG.Value = g;
+            SliderB.Value = b;
+            _isInitialized = true;
+
+            G19Hardware.SetBacklightColor(r, g, b);
+            UpdateMProfileUI();
             UpdateMLeds();
+            RenderAndSendLcdFrame();
         }
+
 
         private void UpdateMLeds()
         {
@@ -275,7 +331,8 @@ namespace G19ControlCenter
         {
             try
             {
-                File.WriteAllText(_colorFilePath, JsonSerializer.Serialize(_mColors));
+                string json = JsonSerializer.Serialize(_mColors);
+                File.WriteAllText(_colorFilePath, json);
             }
             catch (Exception ex)
             {
@@ -289,15 +346,27 @@ namespace G19ControlCenter
             {
                 if (File.Exists(_colorFilePath))
                 {
-                    var loaded = JsonSerializer.Deserialize<byte[][]>(File.ReadAllText(_colorFilePath));
+                    var loaded = JsonSerializer.Deserialize<int[][]>(File.ReadAllText(_colorFilePath));
                     if (loaded is { Length: 3 })
                     {
                         for (int i = 0; i < 3; i++)
-                            if (loaded[i].Length == 3) _mColors[i] = loaded[i];
+                        {
+                            var row = loaded.ElementAt(i);
+                            if (row is { Length: 3 })
+                            {
+                                var target = _mColors.ElementAt(i);
+                                target.SetValue(row.ElementAt(0), 0);
+                                target.SetValue(row.ElementAt(1), 1);
+                                target.SetValue(row.ElementAt(2), 2);
+                            }
+                        }
                     }
                 }
             }
-            catch { }
+            catch (Exception ex)
+            {
+                LogMacro($"Fout bij laden kleuren: {ex.Message}");
+            }
         }
 
         private void OnG19KeyPressed(G19Key key)
