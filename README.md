@@ -48,36 +48,41 @@ A lightweight, modern open-source replacement for the legacy Logitech Gaming Sof
 
 ---
 
-## ✨ Current Features
-* **320x240 Color LCD Support:** Direct USB rendering via WinUSB (currently displaying a live digital clock, date, active M-profile, and last pressed G-key, plus a real-time preview in the app).
-* **Full RGB Backlight Control:** 16 one-click color presets + smooth R/G/B sliders with live hardware sync.
-* **M1 / M2 / M3 Hardware Profiles:** On-the-fly switching between 3 color profiles, synchronized with the physical **M1, M2, M3** LEDs on the keyboard and saved automatically in `g19_colors.json`.
-* **G1 – G12 Macro Key Detection:** Hardware-level RawInput listener for `PID_C229` G-keys without needing legacy Logitech drivers.
-* **System Tray & Windows Startup:** Runs quietly in the background next to the Windows clock, with a dedicated **Settings** window to enable *Start with Windows* (`--minimized`).
+# ⌨️ Logitech G19 Control Center (Windows 10 / 11)
+
+A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS), designed to bring the **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
+
+> **Release Model:** Freeware binary releases for daily use. Source code is currently kept private during active development.
 
 ---
 
-## 🛠️ Driver Setup (Required once via Zadig)
-Because Windows 11 no longer supports the legacy Logitech LCD driver out of the box, the G19's display interface needs **WinUSB**:
-1. Download and open [Zadig](https://akeo.ie).
-2. Go to **Options** → **List All Devices**.
+## ✨ Features
+* **🖥️ 320x240 Color LCD Support:** Direct USB rendering via WinUSB with modular screens (Digital Clock, Live CPU/RAM System Monitor, and more).
+* **🎨 Full RGB Backlight Control:** 16 one-click color presets + fine-grained R/G/B sliders with instant hardware sync.
+* **🔘 Synced M1 / M2 / M3 Profiles:** Switch profiles directly from the keyboard or the app. Each profile remembers its own color and lights up the corresponding physical M-LED on your G19.
+* **⚡ G1 – G12 Macro Key Support:** Hardware-level key detection without legacy Logitech drivers.
+* **🚀 System Tray & Windows Startup:** Runs quietly in the background next to the Windows clock, with a built-in **Settings** window for *Start with Windows (minimized)*.
+
+---
+
+## 📦 Installation & Quick Start
+
+### Step 1: One-Time Driver Setup (Zadig)
+To allow direct communication with the G19's color LCD on Windows 11:
+1. Download [Zadig](https://akeo.ie) and run it.
+2. Click **Options** → **List All Devices**.
 3. Select **`G19 Gaming Keyboard (Display interface) (Interface 0)`** (`VID: 046D`, `PID: C229`, `MI_00`).
 4. Set the target driver to **WinUSB** and click **Replace Driver**.
-5. ⚠️ **Important:** Leave `Interface 1` (`Macro interface`, `MI_01`) on the default **`HidUsb`** driver so G-keys and RGB lighting keep working!
+5. ⚠️ **Important:** Leave `Interface 1` (`Macro interface`, `MI_01`) on **`HidUsb`** so G-keys and RGB lighting keep working!
+
+### Step 2: Run G19 Control Center
+1. Go to the **[Releases](../../releases)** page and download the latest `G19ControlCenter-win-x64.zip`.
+2. Extract it to a permanent folder (e.g. `C:\Program Files\G19ControlCenter\`).
+3. Run **`G19ControlCenter.exe`**.
+4. *(Optional)* Open **⚙ Settings** in the top toolbar to enable **Start with Windows** + **Start minimized to tray**.
 
 ---
 
-## 🚀 Roadmap to Beta v0.1
-- [x] WinUSB 320x240 RGB565 LCD driver & live preview
-- [x] RGB backlight sliders & 16 presets
-- [x] M1 / M2 / M3 LED sync & persistent color profiles
-- [x] System Tray & *Start with Windows* (`--minimized`)
-- [ ] **UI Macro Editor** (assign custom apps, URLs, or keystrokes to G1–G12 per M-profile)
-- [ ] **LCD Widgets & Soft-Button Navigation** (CPU/RAM monitor, media info, and multi-page switching)
-- [ ] **Single-file self-contained release build**
+## 💬 Feedback & Feature Requests
+Found a bug or have an idea for a new LCD module? Feel free to open an **Issue** on this repository!
 
----
-
-## 💻 Tech Stack
-* **Framework:** C# / WPF on **.NET 11** (Windows x64)
-* **USB / HID:** `LibUsbDotNet` (LCD) + Native Win32 HID / RawInput P/Invoke (RGB, M-LEDs & G-Keys)
