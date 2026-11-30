@@ -48,7 +48,15 @@ A lightweight, modern open-source replacement for the legacy Logitech Gaming Sof
 
 ---
 
-## ✨ Current Features
+# ⌨️ Logitech G19 Control Center — Beta v1.0 (Windows 10 / 11)
+
+A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS), built to bring the legendary **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
+
+> **Release Model:** Freeware binary releases (`Beta v1.0`) for daily use. Source code is currently kept private during active development.
+
+---
+
+## ✨ Features in Beta v1.0
 * **🖥️ 320x240 Color LCD Display:** Direct USB rendering via WinUSB showing a live digital clock, date, active M-profile indicator, and last pressed G-key—complete with a real-time preview inside the app.
 * **🎨 Full RGB Backlight Control:** 16 one-click color presets + smooth R/G/B sliders with instant hardware sync.
 * **🔘 Dedicated M1 / M2 / M3 Color Profiles:** On-the-fly switching between 3 independent backlight color profiles, synchronized with the physical **M1, M2, M3** LEDs on the keyboard and automatically saved in `g19_colors.json`.
@@ -71,8 +79,8 @@ To allow direct communication with the G19's color LCD on Windows 11:
 4. Set the target driver to **WinUSB** and click **Replace Driver**.
 5. ⚠️ **Important:** Leave `Interface 1` (`Macro interface`, `MI_01`) on **`HidUsb`** so G-keys, M-LEDs, and RGB lighting keep working!
 
-### Step 2: Run G19 Control Center
-1. Go to the **[Releases](../../releases)** page and download the latest `G19ControlCenter-win-x64.zip`.
+### Step 2: Run G19 Control Center (Beta v1.0)
+1. Go to the **[Releases](../../releases)** page and download **`G19ControlCenter-Beta-v1.0-win-x64.zip`**.
 2. Extract it to a permanent folder (e.g. `C:\Program Files\G19ControlCenter\`).
 3. Run **`G19ControlCenter.exe`**.
 4. *(Optional)* Click **⚙ Settings** in the top toolbar to enable **Start with Windows** + **Start minimized to tray**.
