@@ -15,12 +15,13 @@
 > But know this iam not finished with the project and this projects can have some bugs along the way , Iam realy working on it as hard as i can
 >
 ---
-
+# -- Earlyer today --
 > ### Preview Beta will come soon !
 
 > Thank you for your patience :)
 
 ---
+** New Status Update **
 > ## ! Iam happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking .. 
 
 > You can download the first Beta that can work with you at this point 
