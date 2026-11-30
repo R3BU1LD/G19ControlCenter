@@ -56,12 +56,24 @@ A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS),
 
 ---
 
-## ✨ Features
-* **🖥️ 320x240 Color LCD Support:** Direct USB rendering via WinUSB with modular screens (Digital Clock, Live CPU/RAM System Monitor, and more).
-* **🎨 Full RGB Backlight Control:** 16 one-click color presets + fine-grained R/G/B sliders with instant hardware sync.
-* **🔘 Synced M1 / M2 / M3 Profiles:** Switch profiles directly from the keyboard or the app. Each profile remembers its own color and lights up the corresponding physical M-LED on your G19.
-* **⚡ G1 – G12 Macro Key Support:** Hardware-level key detection without legacy Logitech drivers.
-* **🚀 System Tray & Windows Startup:** Runs quietly in the background next to the Windows clock, with a built-in **Settings** window for *Start with Windows (minimized)*.
+# ⌨️ Logitech G19 Control Center (Windows 10 / 11)
+
+A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS), built to bring the legendary **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
+
+> **Release Model:** Freeware binary releases for daily use. Source code is currently kept private during active development.
+
+---
+
+## ✨ Current Features
+* **🖥️ 320x240 Color LCD Display:** Direct USB rendering via WinUSB showing a live digital clock, date, active M-profile indicator, and last pressed G-key—complete with a real-time preview inside the app.
+* **🎨 Full RGB Backlight Control:** 16 one-click color presets + smooth R/G/B sliders with instant hardware sync.
+* **🔘 Dedicated M1 / M2 / M3 Color Profiles:** On-the-fly switching between 3 independent backlight color profiles, synchronized with the physical **M1, M2, M3** LEDs on the keyboard and automatically saved in `g19_colors.json`.
+* **⚡ Built-in G1 – G12 Macro Editor:** Assign custom actions to all 12 programmable G-keys right from the toolbar (**⚡ Macro Editor**):
+  * Launch any application, game, or website (with file browser support)
+  * Automatically type custom text strings
+  * Trigger Media controls (*Play/Pause, Next, Previous, Volume Mute*)
+  * Saved persistently in `g19_macros.json` with built-in debounce protection
+* **⚙️ Toolbar, System Tray & Windows Startup:** Minimizes cleanly next to the Windows clock, with a dedicated **⚙ Settings** window to enable **Start with Windows** (`--minimized`).
 
 ---
 
@@ -73,13 +85,24 @@ To allow direct communication with the G19's color LCD on Windows 11:
 2. Click **Options** → **List All Devices**.
 3. Select **`G19 Gaming Keyboard (Display interface) (Interface 0)`** (`VID: 046D`, `PID: C229`, `MI_00`).
 4. Set the target driver to **WinUSB** and click **Replace Driver**.
-5. ⚠️ **Important:** Leave `Interface 1` (`Macro interface`, `MI_01`) on **`HidUsb`** so G-keys and RGB lighting keep working!
+5. ⚠️ **Important:** Leave `Interface 1` (`Macro interface`, `MI_01`) on **`HidUsb`** so G-keys, M-LEDs, and RGB lighting keep working!
 
 ### Step 2: Run G19 Control Center
 1. Go to the **[Releases](../../releases)** page and download the latest `G19ControlCenter-win-x64.zip`.
 2. Extract it to a permanent folder (e.g. `C:\Program Files\G19ControlCenter\`).
 3. Run **`G19ControlCenter.exe`**.
-4. *(Optional)* Open **⚙ Settings** in the top toolbar to enable **Start with Windows** + **Start minimized to tray**.
+4. *(Optional)* Click **⚙ Settings** in the top toolbar to enable **Start with Windows** + **Start minimized to tray**.
+
+---
+
+## 🗺️ Roadmap
+- [x] WinUSB 320x240 RGB565 LCD driver & live preview
+- [x] 16 RGB color presets & live R/G/B sliders
+- [x] Synced M1 / M2 / M3 color profiles & physical LED control
+- [x] Visual G1 – G12 Macro Editor (`g19_macros.json`)
+- [x] Toolbar, System Tray & *Start with Windows* (`--minimized`)
+- [ ] **Suppress default F1–F12 pass-through** when pressing G1–G12
+- [ ] **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
 
 ---
 
