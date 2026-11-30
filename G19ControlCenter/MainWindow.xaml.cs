@@ -73,9 +73,9 @@ namespace G19ControlCenter
             if (sender is Button btn && btn.Tag is string rgbStr)
             {
                 var parts = rgbStr.Split(',');
-                SliderR.Value = byte.Parse(parts);
-                SliderG.Value = byte.Parse(parts);
-                SliderB.Value = byte.Parse(parts);
+                SliderR.Value = byte.Parse(parts[1]);
+                SliderG.Value = byte.Parse(parts[2]);
+                SliderB.Value = byte.Parse(parts[3]);
             }
         }
 
@@ -113,7 +113,7 @@ namespace G19ControlCenter
         private void OnRawPacketReceived(byte[] packet)
         {
             // Toont alleen pakketten die niet puur nul zijn, handig om extra knoppen te ontdekken
-            if (packet.Length > 1 && (packet != 0 || packet != 0))
+            if (packet.Length > 1 && (packet[0] != 0 || packet[1] != 0))
             {
                 Dispatcher.Invoke(() =>
                 {
