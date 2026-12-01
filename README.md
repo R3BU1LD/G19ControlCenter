@@ -37,7 +37,7 @@
 
 ## After I was done with it
 
-<img width="4080" height="3060" alt="IMG_20261201_111709" src="https://github.com/user-attachments/assets/ff1912b0-1f0f-4aa6-b231-c0463a8eee28" />
+<img width="4080" height="1753" alt="IMG_20261201_111709" src="https://github.com/user-attachments/assets/fc982e31-0ac3-4935-9822-e6fec70a8317" />
 
 ---
 
