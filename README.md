@@ -26,7 +26,7 @@
 
 ---
 
-> <img width="979" height="689" alt="Schermafbeelding 2026-12-01 113021" src="https://github.com/user-attachments/assets/5d794077-c1eb-4b1e-b065-b14cd8856f51" />
+> <img width="980" height="696" alt="Schermafbeelding 2026-12-01 141127" src="https://github.com/user-attachments/assets/c7e7852b-eac9-439e-b12e-b35411eede31" />
 ---
 
 ## With Core Isolation started to have negative affect on Logitech Software
