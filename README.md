@@ -29,10 +29,14 @@
 > <img width="979" height="689" alt="Schermafbeelding 2026-12-01 113021" src="https://github.com/user-attachments/assets/5d794077-c1eb-4b1e-b065-b14cd8856f51" />
 ---
 
-## Before Core Isolation started to have negative affect on Logitech Software
+## With Core Isolation started to have negative affect on Logitech Software
+
 <img width="4080" height="3060" alt="IMG_20261201_111341" src="https://github.com/user-attachments/assets/4dcea9bb-4acb-4fff-95f3-4850444d9948" />
+
 ---
+
 ## After I was done with it
+
 <img width="4080" height="3060" alt="IMG_20261201_111709" src="https://github.com/user-attachments/assets/ff1912b0-1f0f-4aa6-b231-c0463a8eee28" />
 
 ---
