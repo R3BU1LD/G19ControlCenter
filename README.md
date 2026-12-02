@@ -112,7 +112,31 @@ To allow direct communication with the G19's color LCD on Windows 11:
 - [ ] **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
 
 ---
-
 ## 💬 Feedback & Feature Requests
 Found a bug or have an idea for a new LCD module? Feel free to open an **Issue** on this repository!
+
+---
+> ## *Announcement 12-02-2026*
+Iam proude to announce that the program is going to be bigger and better than before however iam still developing over time trying to improve the application 
+
+Version V2 is underway and boy you going to need an bigger boat for this one .. Much improvement much more modules added . this can't be explained at this point but be sure this is gonna make allot of people happy
+
+# Hold on foks i need to test this program much more to be sure you peeps gonna have an great time with the G19 once again .. For now you can download the first Beta 1.0 ..  Later this week i will release my proudest 
+version 2.0 . Hang on tight XD
+
+Once again thank you for your patience ..
+
+However i cant do this without some of you guys out there so here the credits to you all that gave me the oppertunity to build an application that brings back the G19 Gaming back in our lives !
+---
+> # Pay them a visit if you have the time give them some coffee :) if you realy enjoy this program 
+
+## 🙏 Credits & Acknowledgements
+
+* **[endlessmind](https://github.com/endlessmind)** — Special thanks for the foundational reverse-engineering work on the Logitech G19 USB display protocol ([G19LCD](https://github.com/endlessmind/G19LCD) & [Logitech-G19-display-reverse-engineering](https://github.com/endlessmind/Logitech-G19-display-reverse-engineering)), which documented the 320×240 RGB565 frame structure.
+* **[LibUsbDotNet](https://github.com)** — User-mode USB communication library used for display rendering and Interrupt IN button polling (`Endpoint 0x81`).
+* **[Zadig](https://akeo.ie)** — WinUSB driver installation utility enabling legacy-free operation under Windows 11 Core Isolation.
+* **[Wireshark](https://wireshark.org) & [USBPcap](https://desowin.org)** — Used to capture and decode the G19 bezel button (`L-key`) HID/Interrupt bitmasks.
+
+---
+
 
