@@ -121,7 +121,7 @@ Iam proude to announce that the program is going to be bigger and better than be
 
 Version V2 is underway and boy you going to need an bigger boat for this one .. Much improvement much more modules added . this can't be explained at this point but be sure this is gonna make allot of people happy
 
-# Hold on foks i need to test this program much more to be sure you peeps gonna have an great time with the G19 once again .. For now you can download the first Beta 1.0 ..  Later this week i will release my proudest 
+> ###  Hold on folks i need to test this program much more to be sure you peeps gonna have an great time with the G19 once again .. For now you can download the first Beta 1.0 ..  Later this week i will release my proudest 
 version 2.0 . Hang on tight XD
 
 Once again thank you for your patience ..
