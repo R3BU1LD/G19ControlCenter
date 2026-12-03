@@ -184,12 +184,13 @@ However i cant do this without some of you guys out there so here the credits to
 ---
 > ## Pay them a visit if you have the time give them some coffee :) if you realy enjoy this program 
 
+---
 ## 🙏 Credits & Acknowledgements
 
 * **[endlessmind](https://github.com/endlessmind)** — Special thanks for the foundational reverse-engineering work on the Logitech G19 USB display protocol ([G19LCD](https://github.com/endlessmind/G19LCD) & [Logitech-G19-display-reverse-engineering](https://github.com/endlessmind/Logitech-G19-display-reverse-engineering)), which documented the 320×240 RGB565 frame structure.
 * **[LibUsbDotNet](https://github.com)** — User-mode USB communication library used for display rendering and Interrupt IN button polling (`Endpoint 0x81`).
 * **[Zadig](https://akeo.ie)** — WinUSB driver installation utility enabling legacy-free operation under Windows 11 Core Isolation.
-
+---
 
 ## 💬 Community, Feedback & Feature Requests
 
