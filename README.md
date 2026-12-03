@@ -163,23 +163,9 @@ Found a bug or have an idea for a new LCD module? Feel free to open an **Issue**
 > ## *Announcement 12-02-2026*
 Iam proude to announce that the program is going to be bigger and better than before however iam still developing over time trying to improve the application 
 ---
-Version V2 is underway and boy you going to need an bigger boat for this one .. Much improvement much more modules added . this can't be explained at this point but be sure this is gonna make allot of people happy
---
-> ###  Hold on folks
-> I need to test this program much more to be sure you peeps gonna have an great time with the G19 once again ..
-> For now you can download the first Beta 1.0 ..
-> Later this week i will release my proudest software packadge i could build to date to help allot of you people that having the same Core Isolation problem and not able to run the original software from Logitech because > Logitech refuses to work under heavy conditions .
-> But not anymore 2022 the year Logitech stoped supporting G19 keyboard leaving people in the dust while the Keyboard still able to run with the right people working on it .
-> This community is realy great and i respect that and thats why iam here to help others that helped me creating the biggest ideas i could think off.
->
-> So soon the more stable version will come with some pre build goodies around it so you will enjoy every button you can push on it . 
-
-
-Once again thank you for your patience ..
-
 However i cant do this without some of you guys out there so here the credits to you all that gave me the oppertunity to build an application that brings back the G19 Gaming back in our lives !
 ---
-> # Pay them a visit if you have the time give them some coffee :) if you realy enjoy this program 
+> ## Pay them a visit if you have the time give them some coffee :) if you realy enjoy this program 
 
 ## 🙏 Credits & Acknowledgements
 
