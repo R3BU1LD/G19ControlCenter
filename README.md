@@ -101,15 +101,15 @@ To allow direct communication with the G19's color LCD on Windows 11:
 4. *(Optional)* Click **⚙ Settings** in the top toolbar to enable **Start with Windows** + **Start minimized to tray**.
 
 ---
-
+This is how V2 is atm :)
 ## 🗺️ Roadmap
 - [x] WinUSB 320x240 RGB565 LCD driver & live preview
 - [x] 16 RGB color presets & live R/G/B sliders
 - [x] Synced M1 / M2 / M3 color profiles & physical LED control
 - [x] Visual G1 – G12 Macro Editor (`g19_macros.json`)
 - [x] Toolbar, System Tray & *Start with Windows* (`--minimized`)
-- [ ] **Suppress default F1–F12 pass-through** when pressing G1–G12
-- [ ] **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
+- [x] **Suppress default F1–F12 pass-through** when pressing G1–G12
+- [x] **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
 
 ---
 ## 💬 Feedback & Feature Requests
