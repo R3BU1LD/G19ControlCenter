@@ -127,19 +127,31 @@ This is the checklist for Beta 1.0
 
 ---
 ## Whats new in V2
+--
 
 <img width="964" height="680" alt="Schermafbeelding 2026-12-03 150320" src="https://github.com/user-attachments/assets/a26ce580-6e9e-4816-a011-32741be45fa2" />
 
+--
+
 <img width="953" height="673" alt="Schermafbeelding 2026-12-03 150924" src="https://github.com/user-attachments/assets/3a914538-0ff2-4088-a00b-4b5f36caad4c" />
+
+--
 
 <img width="962" height="682" alt="Schermafbeelding 2026-12-03 150833" src="https://github.com/user-attachments/assets/b68ac3bb-f41b-4e95-9280-6781f6baf340" />
 
+--
+
 <img width="711" height="519" alt="Schermafbeelding 2026-12-03 150953" src="https://github.com/user-attachments/assets/b8df58a8-eb12-49f7-9d43-9040e821d988" />
+
+--
 
 <img width="961" height="667" alt="Schermafbeelding 2026-12-03 151033" src="https://github.com/user-attachments/assets/3ae24c7f-f17e-410b-8012-09ca85822766" />
 
+--
+
 <img width="483" height="394" alt="Schermafbeelding 2026-12-03 151007" src="https://github.com/user-attachments/assets/d608b1a9-ae06-4422-ba9b-c0ab8e76a0bb" />
 
+--
 
 ---
 ## 🗺️ Roadmap
