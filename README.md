@@ -113,6 +113,8 @@ To allow direct communication with the G19's color LCD on Windows 11:
 > ## This application is tested under heavy conditions and Passed the Core Isolation security checkup everything looks safe to use no more blockades !
 ---
 
+
+
 This is the checklist for Beta 1.0 
 ## 🗺️ Roadmap
 - ✅ WinUSB 320x240 RGB565 LCD driver & live preview
@@ -124,7 +126,12 @@ This is the checklist for Beta 1.0
 - [ ] **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
 
 ---
-This is the checklist for Beta 2.0
+## Whats new in V2
+
+<img width="964" height="680" alt="Schermafbeelding 2026-12-03 150320" src="https://github.com/user-attachments/assets/a26ce580-6e9e-4816-a011-32741be45fa2" />
+
+
+---
 ## 🗺️ Roadmap
 - ✅ WinUSB 320x240 RGB565 LCD driver & live preview
 - ✅ 16 RGB color presets & live R/G/B sliders
