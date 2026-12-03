@@ -111,13 +111,32 @@ To allow direct communication with the G19's color LCD on Windows 11:
 
 This is the checklist for Beta 1.0 
 ## 🗺️ Roadmap
-- [x] WinUSB 320x240 RGB565 LCD driver & live preview
-- [x] 16 RGB color presets & live R/G/B sliders
-- [x] Synced M1 / M2 / M3 color profiles & physical LED control
-- [x] Visual G1 – G12 Macro Editor (`g19_macros.json`)
-- [x] Toolbar, System Tray & *Start with Windows* (`--minimized`)
+- ✅ WinUSB 320x240 RGB565 LCD driver & live preview
+- ✅ 16 RGB color presets & live R/G/B sliders
+- ✅ Synced M1 / M2 / M3 color profiles & physical LED control
+- ✅ Visual G1 – G12 Macro Editor (`g19_macros.json`)
+- ✅ Toolbar, System Tray & *Start with Windows* (`--minimized`)
 - [ ] **Suppress default F1–F12 pass-through** when pressing G1–G12
 - [ ] **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
+
+---
+This is the checklist for Beta 2.0
+## 🗺️ Roadmap
+- ✅ WinUSB 320x240 RGB565 LCD driver & live preview
+- ✅ 16 RGB color presets & live R/G/B sliders
+- ✅ Synced M1 / M2 / M3 color profiles & physical LED control
+- ✅ Visual G1 – G12 Macro Editor (`g19_macros.json`)
+- ✅ Toolbar, System Tray & *Start with Windows* (`--minimized`)
+- ✅ **Suppress default F1–F12 pass-through** when pressing G1–G12
+- ✅ **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
+- ✅ Passed the Core Isolation security check ( you are save to use Core Isolation with this program )
+- ✅ Changed the UI in an more friendly perspective
+- ✅ Added New Modules to the UI and LCD Display
+- You have now fancy clocks at your display from digital to analog clocks at your disposal. 
+- ✅ Gave more control on the navigation buttons . You can new select modules directly into the LCD screen .
+- ✅ Adjusted some of the G Keys and how they should act you can program this thru the MR button and change the G keys at your will you will be prompted by the applictation
+- when you have already an program or hotkey under it.
+- ✅ Added an Demo Button so you can see the colors randomize with all the rgb and lcd clock <- if you have selected neon + profile clock even that will change with the same colors.
 
 ---
 ## 💬 Feedback & Feature Requests
