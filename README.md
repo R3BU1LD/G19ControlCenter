@@ -131,12 +131,18 @@ This is the checklist for Beta 2.0
 - ✅ **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
 - ✅ Passed the Core Isolation security check ( you are save to use Core Isolation with this program )
 - ✅ Changed the UI in an more friendly perspective
-- ✅ Added New Modules to the UI and LCD Display
-- You have now fancy clocks at your display from digital to analog clocks at your disposal. 
+- ✅ Added New Modules to the UI and LCD Display You have now fancy clocks for your display from digital to analog clocks directcly shown in the lcd screen 
 - ✅ Gave more control on the navigation buttons . You can new select modules directly into the LCD screen .
 - ✅ Adjusted some of the G Keys and how they should act you can program this thru the MR button and change the G keys at your will you will be prompted by the applictation
 - when you have already an program or hotkey under it.
 - ✅ Added an Demo Button so you can see the colors randomize with all the rgb and lcd clock <- if you have selected neon + profile clock even that will change with the same colors.
+- ✅ Added an better Media display module , now you see the media you play directly in the lcd you can control it thru the media buttons on your keyboard.
+- ✅ Added an better cpu and memmory module to be more eye catchy
+- ✅ Cleaned up some UI object that isnt relative anymore ( I want you to have an stable application that is lighweight and easyer to use. you dont need all this developer debuggers.
+- However i left this in an new spot if anyone enccounterd problems than you have an option to save the log and send it over to me so i can help .
+- ✅ This program became more stable over time and i realy hope that people can enjoy there Logitech G19 Gaming Keyboard without any fuzz and trouble.
+- ✅ Thinking about Community Templates .
+- In the near future if you wanna help build some fancy display modules ill make that possible for you to do including instruction how you could help .
 
 ---
 ## 💬 Feedback & Feature Requests
