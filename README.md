@@ -106,7 +106,7 @@ To allow direct communication with the G19's color LCD on Windows 11:
 <img width="240" height="240"  alt="CoreSafe" src="https://github.com/user-attachments/assets/dd52bb14-3e06-45da-afa6-7e8e91252c0c" />
 <p
 
-### This is tested under heavy condition and Passed the Core Isolation security everything looks safe to use no more blockades !
+> ## This application is tested under heavy conditions and Passed the Core Isolation security checkup everything looks safe to use no more blockades !
 ---
 
 This is the checklist for Beta 1.0 
