@@ -102,9 +102,11 @@ To allow direct communication with the G19's color LCD on Windows 11:
 4. *(Optional)* Click **⚙ Settings** in the top toolbar to enable **Start with Windows** + **Start minimized to tray**.
 
 ---
+<p align="center">
+<img width="240" height="240"  alt="CoreSafe" src="https://github.com/user-attachments/assets/dd52bb14-3e06-45da-afa6-7e8e91252c0c" />
+<p
 
-<img width="240" height="240" alt="CoreSafe" src="https://github.com/user-attachments/assets/dd52bb14-3e06-45da-afa6-7e8e91252c0c" />
-
+### This is tested under heavy condition and Passed the Core Isolation security everything looks safe to use no more blockades !
 ---
 
 This is the checklist for Beta 1.0 
