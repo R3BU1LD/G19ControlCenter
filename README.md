@@ -19,11 +19,7 @@
 >
 > But know this iam not finished with the project and this projects can have some bugs along the way , Iam realy working on it as hard as i can
 >
----
-# -- Earlyer today --
-> ### Preview Beta will come soon !
 
-> Thank you for your patience :)
 
 ---
 ** New Status Update 11-30-2026**
