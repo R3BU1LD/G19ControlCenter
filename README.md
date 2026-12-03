@@ -140,17 +140,17 @@ This is the checklist for Beta 1.0
 <img width="962" height="682" alt="Schermafbeelding 2026-12-03 150833" src="https://github.com/user-attachments/assets/b68ac3bb-f41b-4e95-9280-6781f6baf340" />
 
 ---
-
+<p align="center">
 <img width="711" height="519" alt="Schermafbeelding 2026-12-03 150953" src="https://github.com/user-attachments/assets/b8df58a8-eb12-49f7-9d43-9040e821d988" />
-
+<p
 ---
 
 <img width="961" height="667" alt="Schermafbeelding 2026-12-03 151033" src="https://github.com/user-attachments/assets/3ae24c7f-f17e-410b-8012-09ca85822766" />
 
 ---
-
+<p align="center">
 <img width="483" height="394" alt="Schermafbeelding 2026-12-03 151007" src="https://github.com/user-attachments/assets/d608b1a9-ae06-4422-ba9b-c0ab8e76a0bb" />
-
+<p
 ---
 
 ---
