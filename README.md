@@ -176,11 +176,6 @@ This is the checklist for Beta 1.0
 - ✅ This program became more stable over time and i realy hope that people can enjoy there Logitech G19 Gaming Keyboard without any fuzz and trouble.
 - ✅ Thinking about Community Templates .
 - In the near future if you wanna help build some fancy display modules ill make that possible for you to do including instruction how you could help .
-
----
-## 💬 Feedback & Feature Requests
-Found a bug or have an idea for a new LCD module? Feel free to open an **Issue** on this repository!
-
 ---
 > ## *Announcement 12-02-2026*
 Iam proude to announce that the program is going to be bigger and better than before however iam still developing over time trying to improve the application 
@@ -194,6 +189,13 @@ However i cant do this without some of you guys out there so here the credits to
 * **[endlessmind](https://github.com/endlessmind)** — Special thanks for the foundational reverse-engineering work on the Logitech G19 USB display protocol ([G19LCD](https://github.com/endlessmind/G19LCD) & [Logitech-G19-display-reverse-engineering](https://github.com/endlessmind/Logitech-G19-display-reverse-engineering)), which documented the 320×240 RGB565 frame structure.
 * **[LibUsbDotNet](https://github.com)** — User-mode USB communication library used for display rendering and Interrupt IN button polling (`Endpoint 0x81`).
 * **[Zadig](https://akeo.ie)** — WinUSB driver installation utility enabling legacy-free operation under Windows 11 Core Isolation.
+
+
+## 💬 Community, Feedback & Feature Requests
+
+Dusted off your G19, want to share your setup, or have an idea for a new LCD module? Come say hello in **[GitHub Discussions](https://github.com)**!
+
+Found a bug? Feel free to open an **[Issue](https://github.com)** (and attach your log via **📋 System Logger → 💾 Export Log (.txt)** if needed).
 
 
 ---
