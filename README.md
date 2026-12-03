@@ -1,4 +1,4 @@
-<img width="240" height="240" alt="CoreSafe" src="https://github.com/user-attachments/assets/dd52bb14-3e06-45da-afa6-7e8e91252c0c" />
+
 <img width="1408" height="768" alt="image_b9249c5" src="https://github.com/user-attachments/assets/ae59041b-9f21-4d3b-ba68-b43b6b7e0528" />
 
 ---
@@ -111,7 +111,7 @@ This is the checklist for Beta 1.0
 - [x] Toolbar, System Tray & *Start with Windows* (`--minimized`)
 - [ ] **Suppress default F1–F12 pass-through** when pressing G1–G12
 - [ ] **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
-
+<img width="240" height="240" alt="CoreSafe" src="https://github.com/user-attachments/assets/dd52bb14-3e06-45da-afa6-7e8e91252c0c" />
 ---
 ## 💬 Feedback & Feature Requests
 Found a bug or have an idea for a new LCD module? Feel free to open an **Issue** on this repository!
