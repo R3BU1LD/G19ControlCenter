@@ -46,14 +46,16 @@ More Modules beeing added and much more to look for
 - **3D Glass Progress Bars:** Glossy, high-contrast telemetry bars with real-time network throughput (`DL` / `UL`) and active M1/M2/M3 profile indicators.
 
 ---
-# Earlyer news from this week
-> ## Version 2.0 Beta has just released you can download now the latest version to date have fun everyone
->
+
 ---
 
 
 ** New Status Update 11-30-2026**
 > ## ! I am happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking ..
+>
+# Earlyer news from this week
+> ## Version 2.0 Beta has just released you can download now the latest version to date have fun everyone
+>
 
 ---
 
