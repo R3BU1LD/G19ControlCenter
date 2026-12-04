@@ -196,6 +196,64 @@ Dusted off your G19, want to share your setup, or have an idea for a new LCD mod
 
 Found a bug? Feel free to open an **[Issue](https://github.com)** (and attach your log via **📋 System Logger → 💾 Export Log (.txt)** if needed).
 
+---
+## 🧩 Community LCD Module Guide (Contribute Your Own Widget)
+
+Want to build a custom **320×240 LCD widget** for **R3BU1LD G19 Control Center** (such as Network Speed, GPU Telemetry, Weather, or Game Stats)? You don't need the full source code—just share a single `.cs` file in **[GitHub Discussions](https://github.com)**!
+
+The app automatically discovers any class implementing `ILcdModule`, so your widget can be dropped straight into the next release (with full credits to you!).
+
+### 📋 Rules & Guidelines
+* **Resolution:** `320 × 240` pixels (`System.Drawing.Graphics` / GDI+)
+* **Framework:** `.NET 11` (Windows)
+* **Self-Contained:** Keep everything inside **one single `.cs` file** using standard .NET / Windows APIs.
+* **Non-Blocking & Safe:** Keep `UpdateData()` and `Render()` fast (run any network/API calls asynchronously in the background) and make sure it runs cleanly with **Windows Core Isolation enabled**.
+
+### 💻 Starter Template (`MyCustomModule.cs`)
+
+```csharp
+using System;
+using System.Drawing;
+
+namespace G19ControlCenter.LcdModules
+{
+    // Copy this template into a new class to build a community LCD widget.
+    // Implement UpdateData to refresh values and Render to draw within 320x240 pixels.
+    // Return a unique SortOrder to position your module in the HUD switcher.
+    public sealed class MyCustomModule : ILcdModule
+    {
+        public string Name => "COMMUNITY MODULE";
+        public string Author => "Your Name";
+        public int SortOrder => 100;
+
+        public void UpdateData()
+        {
+            // Refresh sensor, clock, or other data before each render.
+        }
+
+        public void Render(Graphics g, int activeMProfile, string lastPressedKey)
+        {
+            g.Clear(Color.FromArgb(5, 10, 24));
+            using var font = new Font("Consolas", 14, FontStyle.Bold);
+            using var brush = new SolidBrush(Color.FromArgb(0, 240, 255));
+            g.DrawString(Name, font, brush, 12, 12);
+            g.DrawString(\$"Profile M{activeMProfile} | Last key: {lastPressedKey}", font, brush, 12, 44);
+        }
+
+        // Optional: Uncomment to handle G19 LCD navigation keys ("Left", "Right", "Up", "Down", "Ok", "Back")
+        // public void OnNavigate(string action)
+        // {
+        // }
+    }
+}
+```
+
+### 🚀 How to Submit
+1. Create a post in **[GitHub Discussions](https://github.com)**.
+2. Paste your `.cs` code (and feel free to include a screenshot or mockup!).
+3. Once tested and verified for Core Isolation safety, it will be included in an upcoming release with your name in the credits!
+
+
 
 ---
 
