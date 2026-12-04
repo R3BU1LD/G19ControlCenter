@@ -203,9 +203,12 @@ This is the checklist for Beta 1.0
 - ✅ This program became more stable over time and i realy hope that people can enjoy there Logitech G19 Gaming Keyboard without any fuzz and trouble.
 - ✅ Thinking about Community Templates .
 - In the near future if you wanna help build some fancy display modules ill make that possible for you to do including instruction how you could help .
+
+
 ---
+## Earlyer new this week
 > ## *Announcement 12-02-2026*
-Iam proude to announce that the program is going to be bigger and better than before however iam still developing over time trying to improve the application 
+I am proude to announce that the program is going to be bigger and better than before however iam still developing over time trying to improve the application 
 ---
 However i cant do this without some of you guys out there so here the credits to you all that gave me the oppertunity to build an application that brings back the G19 Gaming back in our lives !
 ---
