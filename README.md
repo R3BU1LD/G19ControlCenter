@@ -52,7 +52,7 @@ More Modules beeing added and much more to look for
 
 ---
 ** New Status Update 11-30-2026**
-> ## ! Iam happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking ..
+> ## ! I am happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking ..
 
 ---
 
