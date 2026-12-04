@@ -1,3 +1,36 @@
+12-04-2026
+## Iam happy to announce that version 2.1 Beta will be released soon ..
+More Ui adjusting 
+More Modules beeing added and much more to look for
+
+## What's New in v2.1.0-beta
+
+### Real-Time 28-Band WASAPI FFT Spectrum Analyzer
+- **True Frequency Separation:** Hardware-accelerated WASAPI loopback audio capture with a 1024-point FFT, displaying live sub-bass/kick frequencies on the left (Red/Gold) and mid/high frequencies on the right (Green/Electric Blue).
+- **Automatic Audio Device Hot-Swap:** Seamlessly follows your active Windows playback output when switching between speakers, USB headsets, and Bluetooth headphones.
+- **Live Master Volume & Mini-Equalizer Sync:** Reads real-time system volume and mute state directly from the active Windows audio endpoint.
+
+### 3-Layer Retro Media & Audio Deck + Album Art
+- **Three Switchable Views (`Left` / `Right` L-keys):** Switch between the **Media & Volume HUD**, the **28-Band Full Spectrum Analyzer**, and the **Retro 3D Player Card**.
+- **Automatic Cover Art & Local Cache:** Fetches matching album artwork and metadata automatically with fast local disk caching (`%LocalAppData%\R3BU1LD\G19ControlCenter\CoverCache`).
+- **4 Selectable Retro Themes (`Up` / `Down` L-keys):** Cycle between *Synthwave '84*, *Solar Overdrive*, *Emerald Matrix*, and *Hyperion Violet*.
+- **Full Winamp & Modern Media Support:** Detects active browser streams (YouTube, Spotify, etc.) alongside classic Winamp playback.
+
+### 25 FPS Full HD Video Theater (`VideoTheaterModule`)
+- **Direct3D 11 Hardware Video Playback:** Plays local `.mp4`, `.mkv`, `.avi`, `.mov`, `.wmv`, and `.webm` files smoothly at 25 FPS on the `320×240` G19 color LCD using built-in Windows Media Foundation codecs—no external codec packs required.
+- **Tuned G19 Display Gamma & Contrast:** Real-time gamma and contrast curve optimization tailored specifically for the G19 LCD panel.
+- **Built-In Media Selector (`OK` L-key) & Keyboard Controls:** Browse files with instant resolution/duration metadata, toggle between full-screen video and Cinema HUD (`Up`/`Down`), seek (`Left`/`Right`), and control playback with physical G19 media keys.
+- **Smart Tray Optimization:** Suspends desktop preview rendering when minimized or hidden to the system tray so 100% of resources go directly to the LCD.
+
+### 3-Layer System Monitor & 3D Glass Telemetry
+- **Expanded Telemetry Views:** Cycle between **Overview (CPU/RAM/GPU/NET)**, **CPU & GPU Thermal/Load Details**, and **Live 60-Second History Graphs**.
+- **3D Glass Progress Bars:** Glossy, high-contrast telemetry bars with real-time network throughput (`DL` / `UL`) and active M1/M2/M3 profile indicators.
+
+---
+
+
+---
+
 > ## Version 2.0 Beta has just released you can download now the latest version to date have fun everyone
 >
 ---
