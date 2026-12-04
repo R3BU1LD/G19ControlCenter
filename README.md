@@ -1,5 +1,5 @@
 12-04-2026
-## Iam happy to announce that version 2.1 Beta will be released soon ..
+## I am happy to announce that version 2.1 Beta will be released soon ..
 More Ui adjusting 
 More Modules beeing added and much more to look for
 
