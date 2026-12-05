@@ -218,7 +218,7 @@ However i cant do this without some of you guys out there so here the credits to
 > ## Pay them a visit if you have the time give them some coffee :) if you realy enjoy this program 
 
 ---
-## 🙏 Credits & Acknowledgements
+## 🙏 Credits & Acknowledgements for those that shared pieces of the puzzle
 
 * **[endlessmind](https://github.com/endlessmind)**
 * **[LibUsbDotNet](https://github.com)**
