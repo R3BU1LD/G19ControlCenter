@@ -220,9 +220,9 @@ However i cant do this without some of you guys out there so here the credits to
 ---
 ## 🙏 Credits & Acknowledgements
 
-* **[endlessmind](https://github.com/endlessmind)** ([G19LCD](https://github.com/endlessmind/G19LCD) & [Logitech-G19-display-reverse-engineering](https://github.com/endlessmind/Logitech-G19-display-reverse-engineering)), 
-* **[LibUsbDotNet](https://github.com)** —
-* **[Zadig](https://akeo.ie)** — WinUSB driver installation utility enabling legacy-free operation under Windows 11 Core Isolation.
+* **[endlessmind](https://github.com/endlessmind)**
+* **[LibUsbDotNet](https://github.com)**
+* **[Zadig](https://akeo.ie)**
 ---
 
 ## 💬 Community, Feedback & Feature Requests
