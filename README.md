@@ -215,12 +215,6 @@ To allow direct communication with the G19's color LCD on Windows 11:
 
 ---
 
-However i cant do this without some of you guys out there so here the credits to you all that gave me the oppertunity to build an application that brings back the G19 Gaming back in our lives !
----
-
-
-
-
 ## 💬 Community, Feedback & Feature Requests
 
 Dusted off your G19, want to share your setup, or have an idea for a new LCD module? Come say hello in **[GitHub Discussions](https://github.com)**!
@@ -284,6 +278,9 @@ namespace G19ControlCenter.LcdModules
 2. Paste your `.cs` code (and feel free to include a screenshot or mockup!).
 3. Once tested and verified for Core Isolation safety, it will be included in an upcoming release with your name in the credits!
 ---
+However i cant do this without some of you guys out there so here the credits to you all that gave me the oppertunity to build an application that brings back the G19 Gaming back in our lives !
+---
+
 ## 🙏 Credits & Acknowledgements for those that shared pieces of the puzzle
 > ## Pay them a visit if you have the time give them some coffee :) if you realy enjoy this program 
 ---
