@@ -133,15 +133,9 @@
 
 A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS), built to bring the legendary **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
 
-> **Release Model:** Freeware binary releases (`Beta v1.0`) for daily use.
+> **Release Model:** Freeware binary releases (`Beta v2.1`) for daily use.
 
 ---
-
-## ✨ Features in Beta v2.1 Beta
-
-
----
-
 ## 📦 Installation & Quick Start
 
 ### Step 1: One-Time Driver Setup (Zadig)
@@ -151,12 +145,13 @@ To allow direct communication with the G19's color LCD on Windows 11:
 3. Select **`G19 Gaming Keyboard (Display interface) (Interface 0)`** (`VID: 046D`, `PID: C229`, `MI_00`).
 4. Set the target driver to **WinUSB** and click **Replace Driver**.
 5. ⚠️ **Important:** Leave `Interface 1` (`Macro interface`, `MI_01`) on **`HidUsb`** so G-keys, M-LEDs, and RGB lighting keep working!
+---
+### Step 2: Run G19 Control Center (Beta v2.1) Installer.
 
-### Step 2: Run G19 Control Center (Beta v1.0)
-1. Go to the **[Releases](../../releases)** page and download **`G19ControlCenter-Beta-v1.0-win-x64.zip`**.
-2. Extract it to a permanent folder (e.g. `C:\Program Files\G19ControlCenter\`).
-3. Run **`G19ControlCenter.exe`**.
-4. *(Optional)* Click **⚙ Settings** in the top toolbar to enable **Start with Windows** + **Start minimized to tray**.
+1. Go to the **[Releases](../../releases)** page and download **`R3BU1LD G19 Control Center 2026 v2.1 Beta`**.
+3. Run **`The Setup Installer that you have downloaded from the release page.`**.
+4. Open R3BU1LD G19 Control Centres from the startmenu if the program wont start .
+5. Have fun en enoy your G19 with many modules created for this keyboard ready for you to use 
 
 ---
 
