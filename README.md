@@ -154,7 +154,7 @@ To allow direct communication with the G19's color LCD on Windows 11:
 1. Go to the **[Releases](../../releases)** page and download **`R3BU1LD G19 Control Center 2026 v2.1 Beta`**.
 3. Run **`The Setup Installer that you have downloaded from the release page.`**.
 4. Open R3BU1LD G19 Control Centre from the startmenu if the program wont start .
-5. Have fun en enoy your G19 with many modules created for this keyboard ready for you to use 
+5. Have fun en enjoy your G19 with many modules created for this keyboard ready for you to use 
 
 ---
 
