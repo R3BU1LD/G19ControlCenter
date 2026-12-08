@@ -16,6 +16,8 @@
 >
 
 ---
+12-04-2026
+## I am happy to announce that version 2.1 Beta is released..
 <img width="1419" height="736" alt="image_8f5210e6" src="https://github.com/user-attachments/assets/f4f12787-65c6-4fbc-88f8-d74ca5b5e279" />
 
 ---
@@ -39,8 +41,7 @@
 **📡 Streamer Deck & Glossy Sci-Fi UI Polish — Live Twitch status 🟣, Discord voice/client status 💬, On-Air timer ⏱️, and upgraded rounded glossy glass buttons 💎 across Video Picker, Video Player, and What's New windows.-
 
 ---
-12-04-2026
-## I am happy to announce that version 2.1 Beta is released..
+
 
 
 ## What's New in v2.1 Beta
