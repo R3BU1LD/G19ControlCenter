@@ -16,6 +16,13 @@
 >
 
 ---
+
+<p align="center">
+<img width="240" height="240"  alt="CoreSafe" src="https://github.com/user-attachments/assets/dd52bb14-3e06-45da-afa6-7e8e91252c0c" />
+<p
+
+> ## This application is tested under heavy conditions and Passed the Core Isolation security checkup everything looks safe to use no more blockades !
+
 08-12-2026
 ## I am happy to announce that version 2.1 Beta is released..
 <img width="1419" height="736" alt="image_8f5210e6" src="https://github.com/user-attachments/assets/f4f12787-65c6-4fbc-88f8-d74ca5b5e279" />
@@ -152,11 +159,7 @@ To allow direct communication with the G19's color LCD on Windows 11:
 4. *(Optional)* Click **⚙ Settings** in the top toolbar to enable **Start with Windows** + **Start minimized to tray**.
 
 ---
-<p align="center">
-<img width="240" height="240"  alt="CoreSafe" src="https://github.com/user-attachments/assets/dd52bb14-3e06-45da-afa6-7e8e91252c0c" />
-<p
 
-> ## This application is tested under heavy conditions and Passed the Core Isolation security checkup everything looks safe to use no more blockades !
 
 ---
 ## Whats new in V2
