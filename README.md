@@ -18,6 +18,18 @@
 ---
 <img width="1419" height="736" alt="image_8f5210e6" src="https://github.com/user-attachments/assets/f4f12787-65c6-4fbc-88f8-d74ca5b5e279" />
 
+---
+✨ Features in Beta 2.1
+
+🎯 Classic Performance Gauge Module — Radial CPU Load Ring with inner tick scale, slanted neon RAM blocks, and live Static / Dynamic color modes.
+⚡ Hardware Telemetry Suite (Power, Thermal & Voltages) — Dedicated real-time G19 LCD modules for CPU & GPU Wattage 🔋, Core/Hotspot/Board temperatures 🌡️, and VCore / +12V / +5V / +3.3V voltage rails 🔌 with Windows 11 26H2 fallback support.
+🎬 Desktop Video Theater & L-Key Monitor Switch — Send G19 LCD video playback straight to a resizable glossy desktop player 🖥️ (with Fullscreen ⛶, -10s/+10s seek ⏪⏩, Loop toggle 🔁, safe audio gain threshold 🔊, and 1-to-1 volume sync) and return to the G19 LCD with a single L-key press 📟.
+🌿 Eco Live Preview Mode — Toggle the 320×240 desktop preview ON or OFF 📺 in MainWindow to eliminate duplicate rendering and keep CPU/RAM usage flat during video and webcam playback.
+📷 Webcam UVC Hardware Image Tuner — Press OK inside the Webcam Monitor to adjust live UVC camera hardware controls 🎛️ (Brightness ☀️, Contrast 🌗, Saturation 🎨, Sharpness 🔍, Gamma, Backlight, Exposure, Focus, Zoom 🔎 & Pan/Tilt) via rounded glossy sliders.
+🎧 Audio Switchboard Module — Switch Windows default playback devices 🔊, adjust per-device volume, and toggle mute 🔇 directly from the G19 LCD.
+📡 Streamer Deck & Glossy Sci-Fi UI Polish — Live Twitch status 🟣, Discord voice/client status 💬, On-Air timer ⏱️, and upgraded rounded glossy glass buttons 💎 across Video Picker, Video Player, and What's New windows.
+
+---
 12-04-2026
 ## I am happy to announce that version 2.1 Beta will be released soon ..
 More Ui adjusting 
