@@ -118,7 +118,7 @@
 
 ---
 
-# ⌨️ Logitech G19 Control Center — Beta v1.0 (Windows 10 / 11)
+# ⌨️ Logitech G19 Control Center — Beta v2.1 (Windows 10 / 11)
 
 A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS), built to bring the legendary **Logitech G19 Gaming Keyboard** back to life on **Windows 10 & Windows 11**.
 
