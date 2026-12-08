@@ -16,6 +16,7 @@
 >
 
 ---
+<img width="1419" height="736" alt="image_8f5210e6" src="https://github.com/user-attachments/assets/f4f12787-65c6-4fbc-88f8-d74ca5b5e279" />
 
 12-04-2026
 ## I am happy to announce that version 2.1 Beta will be released soon ..
