@@ -224,13 +224,7 @@ However i cant do this without some of you guys out there so here the credits to
 ---
 > ## Pay them a visit if you have the time give them some coffee :) if you realy enjoy this program 
 
----
-## 🙏 Credits & Acknowledgements for those that shared pieces of the puzzle
 
-* **[endlessmind](https://github.com/endlessmind)**
-* **[LibUsbDotNet](https://github.com)**
-* **[Zadig](https://akeo.ie)**
----
 
 ## 💬 Community, Feedback & Feature Requests
 
@@ -294,7 +288,13 @@ namespace G19ControlCenter.LcdModules
 1. Create a post in **[GitHub Discussions](https://github.com)**.
 2. Paste your `.cs` code (and feel free to include a screenshot or mockup!).
 3. Once tested and verified for Core Isolation safety, it will be included in an upcoming release with your name in the credits!
+---
+## 🙏 Credits & Acknowledgements for those that shared pieces of the puzzle
 
+* **[endlessmind](https://github.com/endlessmind)**
+* **[LibUsbDotNet](https://github.com)**
+* **[Zadig](https://akeo.ie)**
+---
 
 
 ---
