@@ -213,15 +213,11 @@ To allow direct communication with the G19's color LCD on Windows 11:
 - ✅ Thinking about Community Templates .
 - In the near future if you wanna help build some fancy display modules ill make that possible for you to do including instruction how you could help .
 
+---
 
----
-## Earlyer new this week
-> ## *Announcement 12-02-2026*
-I am proude to announce that the program is going to be bigger and better than before however iam still developing over time trying to improve the application 
----
 However i cant do this without some of you guys out there so here the credits to you all that gave me the oppertunity to build an application that brings back the G19 Gaming back in our lives !
 ---
-> ## Pay them a visit if you have the time give them some coffee :) if you realy enjoy this program 
+
 
 
 
@@ -289,7 +285,8 @@ namespace G19ControlCenter.LcdModules
 3. Once tested and verified for Core Isolation safety, it will be included in an upcoming release with your name in the credits!
 ---
 ## 🙏 Credits & Acknowledgements for those that shared pieces of the puzzle
-
+> ## Pay them a visit if you have the time give them some coffee :) if you realy enjoy this program 
+---
 * **[endlessmind](https://github.com/endlessmind)**
 * **[LibUsbDotNet](https://github.com)**
 * **[Zadig](https://akeo.ie)**
