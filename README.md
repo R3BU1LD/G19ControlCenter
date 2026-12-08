@@ -44,7 +44,7 @@
 More Ui adjusting 
 More Modules beeing added and much more to look for
 
-## What's New in v2.1.0-beta
+## What's New in v2.1 Beta
 
 ### Real-Time 28-Band WASAPI FFT Spectrum Analyzer
 - **True Frequency Separation:** Hardware-accelerated WASAPI loopback audio capture with a 1024-point FFT, displaying live sub-bass/kick frequencies on the left (Red/Gold) and mid/high frequencies on the right (Green/Electric Blue).
