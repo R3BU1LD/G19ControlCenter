@@ -21,6 +21,15 @@
 <img width="1419" height="736" alt="image_8f5210e6" src="https://github.com/user-attachments/assets/f4f12787-65c6-4fbc-88f8-d74ca5b5e279" />
 
 ---
+* **🖥️ 320x240 Color LCD Display:** Direct USB rendering via WinUSB showing a live digital clock, date, active M-profile indicator, and last pressed G-key—complete with a real-time preview inside the app.
+* **🎨 Full RGB Backlight Control:** 16 one-click color presets + smooth R/G/B sliders with instant hardware sync.
+* **🔘 Dedicated M1 / M2 / M3 Color Profiles:** On-the-fly switching between 3 independent backlight color profiles, synchronized with the physical **M1, M2, M3** LEDs on the keyboard and automatically saved in `g19_colors.json`.
+* **⚡ Built-in G1 – G12 Macro Editor:** Assign custom actions to all 12 programmable G-keys right from the toolbar (**⚡ Macro Editor**):
+  * Launch any application, game, or website (with file browser support)
+  * Automatically type custom text strings
+  * Trigger Media controls (*Play/Pause, Next, Previous, Volume Mute*)
+  * Saved persistently in `g19_macros.json` with built-in debounce protection
+* **⚙️ Toolbar, System Tray & Windows Startup:** Minimizes cleanly next to the Windows clock, with a dedicated **⚙ Settings** window to enable **Start with Windows** (`--minimized`).
 
 **✨ Features in Beta 2.1
 
@@ -126,16 +135,8 @@ A lightweight, modern replacement for the legacy Logitech Gaming Software (LGS),
 
 ---
 
-## ✨ Features in Beta v1.0
-* **🖥️ 320x240 Color LCD Display:** Direct USB rendering via WinUSB showing a live digital clock, date, active M-profile indicator, and last pressed G-key—complete with a real-time preview inside the app.
-* **🎨 Full RGB Backlight Control:** 16 one-click color presets + smooth R/G/B sliders with instant hardware sync.
-* **🔘 Dedicated M1 / M2 / M3 Color Profiles:** On-the-fly switching between 3 independent backlight color profiles, synchronized with the physical **M1, M2, M3** LEDs on the keyboard and automatically saved in `g19_colors.json`.
-* **⚡ Built-in G1 – G12 Macro Editor:** Assign custom actions to all 12 programmable G-keys right from the toolbar (**⚡ Macro Editor**):
-  * Launch any application, game, or website (with file browser support)
-  * Automatically type custom text strings
-  * Trigger Media controls (*Play/Pause, Next, Previous, Volume Mute*)
-  * Saved persistently in `g19_macros.json` with built-in debounce protection
-* **⚙️ Toolbar, System Tray & Windows Startup:** Minimizes cleanly next to the Windows clock, with a dedicated **⚙ Settings** window to enable **Start with Windows** (`--minimized`).
+## ✨ Features in Beta v2.1 Beta
+
 
 ---
 
@@ -161,19 +162,6 @@ To allow direct communication with the G19's color LCD on Windows 11:
 <p
 
 > ## This application is tested under heavy conditions and Passed the Core Isolation security checkup everything looks safe to use no more blockades !
----
-
-
-
-This is the checklist for Beta 1.0 
-## 🗺️ Roadmap
-- ✅ WinUSB 320x240 RGB565 LCD driver & live preview
-- ✅ 16 RGB color presets & live R/G/B sliders
-- ✅ Synced M1 / M2 / M3 color profiles & physical LED control
-- ✅ Visual G1 – G12 Macro Editor (`g19_macros.json`)
-- ✅ Toolbar, System Tray & *Start with Windows* (`--minimized`)
-- [ ] **Suppress default F1–F12 pass-through** when pressing G1–G12
-- [ ] **Modular LCD Screens** (Live CPU/RAM Monitor, Media/Spotify widget & LCD button navigation)
 
 ---
 ## Whats new in V2
