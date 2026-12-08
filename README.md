@@ -59,7 +59,7 @@
 
 **📡 Streamer Deck & Glossy Sci-Fi UI Polish — Live Twitch status 🟣, Discord voice/client status 💬, On-Air timer ⏱️, and upgraded rounded glossy glass buttons 💎 across Video Picker, Video Player, and What's New windows.-
 
-## What's New in v2.1 Beta
+## What's New in v2.1 Beta ( Extra )
 
 ### Real-Time 28-Band WASAPI FFT Spectrum Analyzer
 - **True Frequency Separation:** Hardware-accelerated WASAPI loopback audio capture with a 1024-point FFT, displaying live sub-bass/kick frequencies on the left (Red/Gold) and mid/high frequencies on the right (Green/Electric Blue).
@@ -101,7 +101,7 @@
 
 ---
 
-## After I was done with it
+## After I was done with it ( Working Beta 1.0 )
 
 <img width="4080" height="1753" alt="IMG_20261201_111709" src="https://github.com/user-attachments/assets/fc982e31-0ac3-4935-9822-e6fec70a8317" />
 
@@ -112,7 +112,7 @@
 ---
 
 > ### 📢 Notice to All
-> * Please keep in mind that this is an early-stage **Beta** that was built with a lot of time, passion, and late-night stress!
+> * Please keep in mind that this is an later-stage **Beta** that was built with a lot of time, passion, and late-night stress!
 > * It isn't perfect enough for me just yet, so I'm going to build many more modules to expand what the app can do.
 > * For now, you have a fully working application that already restores at least **70% of the classic functionality**—such as changing RGB colors, saving your custom colors under the **M1, M2, and M3** buttons, and seeing everything update in the live view.
 > * I've added a wide selection of one-click color presets along with **3 RGB sliders** for full control over your backlight.
