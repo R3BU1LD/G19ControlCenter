@@ -22,14 +22,18 @@
 
 ---
 * **🖥️ 320x240 Color LCD Display:** Direct USB rendering via WinUSB showing a live digital clock, date, active M-profile indicator, and last pressed G-key—complete with a real-time preview inside the app.
+
 * **🎨 Full RGB Backlight Control:** 16 one-click color presets + smooth R/G/B sliders with instant hardware sync.
+
 * **🔘 Dedicated M1 / M2 / M3 Color Profiles:** On-the-fly switching between 3 independent backlight color profiles, synchronized with the physical **M1, M2, M3** LEDs on the keyboard and automatically saved in `g19_colors.json`.
+
 * **⚡ Built-in G1 – G12 Macro Editor:** Assign custom actions to all 12 programmable G-keys right from the toolbar (**⚡ Macro Editor**):
-  * Launch any application, game, or website (with file browser support)
-  * Automatically type custom text strings
-  * Trigger Media controls (*Play/Pause, Next, Previous, Volume Mute*)
-  * Saved persistently in `g19_macros.json` with built-in debounce protection
-* **⚙️ Toolbar, System Tray & Windows Startup:** Minimizes cleanly next to the Windows clock, with a dedicated **⚙ Settings** window to enable **Start with Windows** (`--minimized`).
+** Launch any application, game, or website (with file browser support)
+** Automatically type custom text strings
+** Trigger Media controls (*Play/Pause, Next, Previous, Volume Mute*)
+** Saved persistently in `g19_macros.json` with built-in debounce protection
+
+**⚙️ Toolbar, System Tray & Windows Startup:** Minimizes cleanly next to the Windows clock, with a dedicated **⚙ Settings** window to enable **Start with Windows** (`--minimized`).
 
 **✨ Features in Beta 2.1
 
