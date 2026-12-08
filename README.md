@@ -36,8 +36,6 @@
 
 **⚙️ Toolbar, System Tray & Windows Startup:** Minimizes cleanly next to the Windows clock, with a dedicated **⚙ Settings** window to enable **Start with Windows** (`--minimized`).
 
-
-
 **🎯 Classic Performance Gauge Module — Radial CPU Load Ring with inner tick scale, slanted neon RAM blocks, and live Static / Dynamic color modes.-
 
 **⚡ Hardware Telemetry Suite (Power, Thermal & Voltages) — Dedicated real-time G19 LCD modules for CPU & GPU Wattage 🔋, -Core/Hotspot/Board temperatures 🌡️, and VCore / +12V / +5V / +3.3V voltage rails 🔌 with Windows 11 26H2 fallback support.-
@@ -53,10 +51,6 @@
 **🎧 Audio Switchboard Module — Switch Windows default playback devices 🔊, adjust per-device volume, and toggle mute 🔇 directly from the G19 LCD.-
 
 **📡 Streamer Deck & Glossy Sci-Fi UI Polish — Live Twitch status 🟣, Discord voice/client status 💬, On-Air timer ⏱️, and upgraded rounded glossy glass buttons 💎 across Video Picker, Video Player, and What's New windows.-
-
----
-
-
 
 ## What's New in v2.1 Beta
 
@@ -80,11 +74,7 @@
 ### 3-Layer System Monitor & 3D Glass Telemetry
 - **Expanded Telemetry Views:** Cycle between **Overview (CPU/RAM/GPU/NET)**, **CPU & GPU Thermal/Load Details**, and **Live 60-Second History Graphs**.
 - **3D Glass Progress Bars:** Glossy, high-contrast telemetry bars with real-time network throughput (`DL` / `UL`) and active M1/M2/M3 profile indicators.
-
 ---
-
----
-
 
 ** New Status Update 11-30-2026**
 > ## ! I am happy to announce my first working Logitech G19 Gaming Keyboard is alive and kicking ..
