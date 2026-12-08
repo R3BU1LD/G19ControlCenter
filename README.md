@@ -117,7 +117,7 @@
 > ### 📢 Notice to All
 > * Please keep in mind that this is an later-stage **Beta** that was built with a lot of time, passion, and late-night stress!
 > * It isn't perfect enough for me just yet, so I'm going to build many more modules to expand what the app can do.
-> * For now, you have a fully working application that already restores at least **70% of the classic functionality**—such as changing RGB colors, saving your custom colors under the **M1, M2, and M3** buttons, and seeing everything update in the live view.
+> * For now, you have a fully working application that already restores at least 100% of the classic functionality**—such as changing RGB colors, saving your custom colors under the **M1, M2, and M3** buttons, and seeing everything update in the live view.
 > * I've added a wide selection of one-click color presets along with **3 RGB sliders** for full control over your backlight.
 > * I have tested this program non-stop to make sure it is safe and reliable for everyone to use. **Don't worry about crashes—I already faced them all for you!**
 > * I am still perfecting the UI to make it bigger, better, and packed with goodies to give your G19 a whole new lease on life.
