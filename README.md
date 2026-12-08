@@ -111,10 +111,6 @@
 
 ---
 
-> You can download the first Beta that can work with you at this point 
-
----
-
 > ### 📢 Notice to All
 > * Please keep in mind that this is an later-stage **Beta** that was built with a lot of time, passion, and late-night stress!
 > * It isn't perfect enough for me just yet, so I'm going to build many more modules to expand what the app can do.
